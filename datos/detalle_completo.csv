@@ -1,0 +1,1230 @@
+﻿id_pedido,nro_renglon,tipo,item,cantidad,fecha_pedido,id_cliente,sexo,partido,medio_de_pago_pref
+90,1,plato_principal,Milanesa napolitana,6,2026-09-18,C036,F,General San Martin,Transferencia
+90,2,plato_principal,Bife,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,3,plato_principal,Pollo con brocoli cremoso,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,4,plato_principal,Pollo grillado,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,5,plato_principal,Souffle de zapallitos,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,6,plato_principal,"Tarta de jamon, queso y huevo",3,2026-09-18,C036,F,General San Martin,Transferencia
+90,7,guarnicion,Papa asada,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,8,guarnicion,Brocoli salteado,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,9,guarnicion,Vegetales asados,3,2026-09-18,C036,F,General San Martin,Transferencia
+90,10,guarnicion,Pure de papa,3,2026-09-18,C036,F,General San Martin,Transferencia
+91,1,plato_principal,"Tarta de puerro, cebolla y queso",5,2026-09-20,C013,F,CABA,Transferencia
+91,2,plato_principal,Noquis de calabaza,1,2026-09-20,C013,F,CABA,Transferencia
+91,3,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-09-20,C013,F,CABA,Transferencia
+91,4,plato_principal,Guiso de lentejas con carne,1,2026-09-20,C013,F,CABA,Transferencia
+91,5,plato_principal,Croqueta de garbanzo y zanahoria,1,2026-09-20,C013,F,CABA,Transferencia
+91,6,plato_principal,Roll de berenjena con carne picada,1,2026-09-20,C013,F,CABA,Transferencia
+91,7,plato_principal,Canelones de verdura y ricota,4,2026-09-20,C013,F,CABA,Transferencia
+91,8,guarnicion,Vegetales asados,1,2026-09-20,C013,F,CABA,Transferencia
+92,1,plato_principal,Estofado de osobuco,2,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,2,plato_principal,Pollo al horno,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,3,plato_principal,Bife,2,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,4,plato_principal,Pollo grillado,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,5,plato_principal,Canelones de verdura y ricota,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,6,plato_principal,Pollo al verdeo,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,7,plato_principal,Cerdo a la barbacoa,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,8,plato_principal,Milanesa napolitana,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,9,guarnicion,Pure mixto,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,10,guarnicion,Milhoja de papa,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,11,guarnicion,Vegetales asados,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,12,guarnicion,Croqueta de zanahoria y zucchini,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,13,guarnicion,Papa asada,2,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,14,guarnicion,Batata asada,1,2026-09-17,C040,F,Vicente Lopez,Transferencia
+92,15,guarnicion,Papa frita,2,2026-09-17,C040,F,Vicente Lopez,Transferencia
+93,1,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-09-21,C011,M,CABA,Transferencia
+93,2,plato_principal,Bife a la criolla,2,2026-09-21,C011,M,CABA,Transferencia
+93,3,plato_principal,Pastel de papa,2,2026-09-21,C011,M,CABA,Transferencia
+93,4,plato_principal,Matambre de cerdo a la pizza,2,2026-09-21,C011,M,CABA,Transferencia
+93,5,plato_principal,Guiso de lentejas,1,2026-09-21,C011,M,CABA,Transferencia
+93,6,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-09-21,C011,M,CABA,Transferencia
+93,7,plato_principal,Cerdo a la barbacoa,2,2026-09-21,C011,M,CABA,Transferencia
+93,8,plato_principal,Pollo a la toscana,1,2026-09-21,C011,M,CABA,Transferencia
+93,9,plato_principal,Milanesa napolitana,1,2026-09-21,C011,M,CABA,Transferencia
+93,10,guarnicion,Papa asada,2,2026-09-21,C011,M,CABA,Transferencia
+93,11,guarnicion,Papa frita,2,2026-09-21,C011,M,CABA,Transferencia
+93,12,guarnicion,Batata asada,2,2026-09-21,C011,M,CABA,Transferencia
+93,13,guarnicion,Pure de calabaza,1,2026-09-21,C011,M,CABA,Transferencia
+93,14,guarnicion,Pure de papa,1,2026-09-21,C011,M,CABA,Transferencia
+94,1,plato_principal,Pollo a la miel y mostaza,2,2026-09-21,C009,F,3 de Febrero,Transferencia
+94,2,plato_principal,"Wok de vegetales, arroz y cerdo",2,2026-09-21,C009,F,3 de Febrero,Transferencia
+94,3,plato_principal,Tortilla de papa,2,2026-09-21,C009,F,3 de Febrero,Transferencia
+94,4,plato_principal,Bife,2,2026-09-21,C009,F,3 de Febrero,Transferencia
+94,5,plato_principal,Croqueta de garbanzo y zanahoria,2,2026-09-21,C009,F,3 de Febrero,Transferencia
+94,6,guarnicion,Vegetales asados,4,2026-09-21,C009,F,3 de Febrero,Transferencia
+95,1,plato_principal,Pollo al verdeo,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,2,plato_principal,Matambrito de pollo relleno,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,3,plato_principal,Estofado de osobuco,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,4,plato_principal,Costillita de cerdo al limon,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,5,plato_principal,Milanesa napolitana,2,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,6,plato_principal,Tortilla de papa,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,7,plato_principal,Bife,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,8,plato_principal,Pollo grillado,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,9,plato_principal,Canelones de verdura y ricota,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,10,guarnicion,Papa asada,4,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,11,guarnicion,Arroz con vegetales,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,12,guarnicion,Pure de batata,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+95,13,guarnicion,Papa con perejil,1,2026-09-21,C005,F,3 de Febrero,Transferencia
+96,1,plato_principal,"Wok de vegetales, arroz y cerdo",2,2026-09-22,C006,F,General San Martin,Transferencia
+96,2,plato_principal,Noquis de calabaza,2,2026-09-22,C006,F,General San Martin,Transferencia
+96,3,plato_principal,Pollo al horno,1,2026-09-22,C006,F,General San Martin,Transferencia
+96,4,plato_principal,Pastel de papa,1,2026-09-22,C006,F,General San Martin,Transferencia
+96,5,plato_principal,Roll de berenjena con carne picada,2,2026-09-22,C006,F,General San Martin,Transferencia
+96,6,plato_principal,Calabaza rellena de humita y queso,2,2026-09-22,C006,F,General San Martin,Transferencia
+96,7,plato_principal,Canelones de verdura y ricota,2,2026-09-22,C006,F,General San Martin,Transferencia
+96,8,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-09-22,C006,F,General San Martin,Transferencia
+96,9,plato_principal,Tarta de brocoli y queso,1,2026-09-22,C006,F,General San Martin,Transferencia
+96,10,guarnicion,Vegetales asados,1,2026-09-22,C006,F,General San Martin,Transferencia
+97,1,plato_principal,Pollo a la toscana,2,2026-09-22,C028,F,San Fernando,Transferencia
+97,2,plato_principal,Matambre de cerdo a la pizza,2,2026-09-22,C028,F,San Fernando,Transferencia
+97,3,plato_principal,Calabaza rellena de humita y queso,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,4,plato_principal,Pastel de papa,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,5,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-09-22,C028,F,San Fernando,Transferencia
+97,6,plato_principal,Souffle de espinaca y ricota con queso,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,7,plato_principal,Filet de merluza al horno,3,2026-09-22,C028,F,San Fernando,Transferencia
+97,8,plato_principal,Milanesa napolitana,3,2026-09-22,C028,F,San Fernando,Transferencia
+97,9,plato_principal,"Salteado de pasta, vegetales y pollo",1,2026-09-22,C028,F,San Fernando,Transferencia
+97,10,plato_principal,Tortilla de papa,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,11,plato_principal,Canelones de verdura y ricota,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,12,plato_principal,Pastel de bondiola y batata,3,2026-09-22,C028,F,San Fernando,Transferencia
+97,13,plato_principal,Zapallito relleno de carne y queso,2,2026-09-22,C028,F,San Fernando,Transferencia
+97,14,plato_principal,Tarta de atun y zapallitos,3,2026-09-22,C028,F,San Fernando,Transferencia
+97,15,plato_principal,Tarta de calabaza y queso,3,2026-09-22,C028,F,San Fernando,Transferencia
+97,16,plato_principal,Tarta de acelga y queso,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,17,plato_principal,Tarta de brocoli y queso,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,18,guarnicion,Pasta,2,2026-09-22,C028,F,San Fernando,Transferencia
+97,19,guarnicion,Milhoja de papa,6,2026-09-22,C028,F,San Fernando,Transferencia
+97,20,guarnicion,Pure de calabaza,2,2026-09-22,C028,F,San Fernando,Transferencia
+97,21,guarnicion,Papa asada,1,2026-09-22,C028,F,San Fernando,Transferencia
+97,22,guarnicion,Brocoli salteado,1,2026-09-22,C028,F,San Fernando,Transferencia
+98,1,plato_principal,Pollo a la toscana,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,2,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,3,plato_principal,Bife a la criolla,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,4,plato_principal,Souffle de zapallitos,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,5,plato_principal,Milanesa napolitana,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,6,plato_principal,Tortilla de papa,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,7,plato_principal,Bife,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,8,plato_principal,Pollo grillado,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,9,plato_principal,Croqueta de pollo y espinaca,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,10,plato_principal,Milhoja de vegetales y queso,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,11,plato_principal,Canelones de verdura y ricota,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,12,plato_principal,Pollo al horno,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,13,plato_principal,Filet de merluza al horno,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,14,plato_principal,Tarta de atun y zapallitos,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,15,plato_principal,"Tarta de jamon, queso y huevo",2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,16,guarnicion,Papa asada,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,17,guarnicion,Pure de calabaza,4,2026-09-23,C014,F,Vicente Lopez,Transferencia
+98,18,guarnicion,Vegetales asados,2,2026-09-23,C014,F,Vicente Lopez,Transferencia
+99,1,plato_principal,Pollo a la toscana,1,2026-09-22,C031,F,Morón,Efectivo
+99,2,plato_principal,Bife a la criolla,2,2026-09-22,C031,F,Morón,Efectivo
+99,3,plato_principal,Pastel de papa,1,2026-09-22,C031,F,Morón,Efectivo
+99,4,plato_principal,Milanesa napolitana,2,2026-09-22,C031,F,Morón,Efectivo
+99,5,plato_principal,Tortilla de papa,1,2026-09-22,C031,F,Morón,Efectivo
+99,6,plato_principal,Bife,2,2026-09-22,C031,F,Morón,Efectivo
+99,7,plato_principal,Bunuelo de espinaca,1,2026-09-22,C031,F,Morón,Efectivo
+99,8,plato_principal,Filet de merluza al horno,1,2026-09-22,C031,F,Morón,Efectivo
+99,9,plato_principal,Medallon de carne con queso,1,2026-09-22,C031,F,Morón,Efectivo
+99,10,plato_principal,Canelones de verdura y ricota,1,2026-09-22,C031,F,Morón,Efectivo
+99,11,plato_principal,Pollo al horno,1,2026-09-22,C031,F,Morón,Efectivo
+99,12,guarnicion,Papa asada,2,2026-09-22,C031,F,Morón,Efectivo
+99,13,guarnicion,Pure de calabaza,2,2026-09-22,C031,F,Morón,Efectivo
+99,14,guarnicion,Vegetales asados,1,2026-09-22,C031,F,Morón,Efectivo
+100,1,plato_principal,Pastel de bondiola y batata,1,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,2,plato_principal,Pastel de papa,2,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,3,plato_principal,Morron relleno de carne y queso,1,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,4,plato_principal,Croqueta de pollo y espinaca,1,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,5,plato_principal,Souffle de zapallitos,1,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,6,plato_principal,Milanesa napolitana,4,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,7,plato_principal,Tarta de atun y zapallitos,2,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,8,plato_principal,"Tarta de jamon, queso y huevo",2,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,9,guarnicion,Batata asada,1,2026-09-28,C034,M,3 de Febrero,Transferencia
+100,10,guarnicion,Vegetales asados,4,2026-09-28,C034,M,3 de Febrero,Transferencia
+101,1,plato_principal,Pollo a la toscana,1,2026-09-28,C022,M,CABA,Transferencia
+101,2,plato_principal,Bife a la criolla,1,2026-09-28,C022,M,CABA,Transferencia
+101,3,plato_principal,Pastel de papa,2,2026-09-28,C022,M,CABA,Transferencia
+101,4,plato_principal,Matambre de cerdo a la pizza,2,2026-09-28,C022,M,CABA,Transferencia
+101,5,plato_principal,Tortilla de acelga,1,2026-09-28,C022,M,CABA,Transferencia
+101,6,plato_principal,Milanesa napolitana,2,2026-09-28,C022,M,CABA,Transferencia
+101,7,plato_principal,Tortilla de papa,1,2026-09-28,C022,M,CABA,Transferencia
+101,8,plato_principal,Canelones de verdura y ricota,2,2026-09-28,C022,M,CABA,Transferencia
+101,9,plato_principal,Guiso de lentejas,2,2026-09-28,C022,M,CABA,Transferencia
+101,10,guarnicion,Papa asada,1,2026-09-28,C022,M,CABA,Transferencia
+102,1,plato_principal,Pollo a la toscana,1,2026-09-25,C027,F,General San Martin,Transferencia
+102,2,plato_principal,"Salteado de pasta, vegetales y pollo",1,2026-09-25,C027,F,General San Martin,Transferencia
+102,3,plato_principal,Pastel de papa,1,2026-09-25,C027,F,General San Martin,Transferencia
+102,4,plato_principal,Matambre de cerdo a la pizza,1,2026-09-25,C027,F,General San Martin,Transferencia
+102,5,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-09-25,C027,F,General San Martin,Transferencia
+102,6,plato_principal,Milanesa napolitana,3,2026-09-25,C027,F,General San Martin,Transferencia
+102,7,plato_principal,Canelones de verdura y ricota,2,2026-09-25,C027,F,General San Martin,Transferencia
+102,8,guarnicion,Brocoli salteado,1,2026-09-25,C027,F,General San Martin,Transferencia
+102,9,guarnicion,Arroz con vegetales,1,2026-09-25,C027,F,General San Martin,Transferencia
+102,10,guarnicion,Pure de calabaza,1,2026-09-25,C027,F,General San Martin,Transferencia
+102,11,guarnicion,Zanahoria y huevo,2,2026-09-25,C027,F,General San Martin,Transferencia
+103,1,plato_principal,Pastel de papa,2,2026-09-29,C011,M,CABA,Transferencia
+103,2,plato_principal,Cerdo a la barbacoa,2,2026-09-29,C011,M,CABA,Transferencia
+103,3,plato_principal,Churrasquito de bondiola,1,2026-09-29,C011,M,CABA,Transferencia
+103,4,plato_principal,Milanesa napolitana,1,2026-09-29,C011,M,CABA,Transferencia
+103,5,plato_principal,"Lasaña de verdura, ricota, jamon y queso",1,2026-09-29,C011,M,CABA,Transferencia
+103,6,plato_principal,Guiso de lentejas,1,2026-09-29,C011,M,CABA,Transferencia
+103,7,plato_principal,Bife a la criolla,2,2026-09-29,C011,M,CABA,Transferencia
+103,8,plato_principal,Matambre de cerdo a la pizza,1,2026-09-29,C011,M,CABA,Transferencia
+103,9,plato_principal,"Tarta de jamon, queso y huevo",1,2026-09-29,C011,M,CABA,Transferencia
+103,10,plato_principal,"Wok de vegetales, arroz y pollo",1,2026-09-29,C011,M,CABA,Transferencia
+103,11,plato_principal,Zapallito relleno de carne y queso,1,2026-09-29,C011,M,CABA,Transferencia
+103,12,guarnicion,Batata asada,2,2026-09-29,C011,M,CABA,Transferencia
+103,13,guarnicion,Espinaca gratinada con salsa blanca,1,2026-09-29,C011,M,CABA,Transferencia
+103,14,guarnicion,Pure de calabaza,2,2026-09-29,C011,M,CABA,Transferencia
+103,15,guarnicion,Papa asada,2,2026-09-29,C011,M,CABA,Transferencia
+103,16,guarnicion,Papa frita,1,2026-09-29,C011,M,CABA,Transferencia
+104,1,plato_principal,Pollo al limon,2,2026-09-29,C041,M,Morón,Transferencia
+104,2,plato_principal,"Guiso de verdura, carne y pasta",2,2026-09-29,C041,M,Morón,Transferencia
+104,3,plato_principal,Pollo a la toscana,4,2026-09-29,C041,M,Morón,Transferencia
+104,4,plato_principal,Estofado de osobuco,4,2026-09-29,C041,M,Morón,Transferencia
+104,5,plato_principal,Pollo a la miel y mostaza,2,2026-09-29,C041,M,Morón,Transferencia
+104,6,guarnicion,Pasta,2,2026-09-29,C041,M,Morón,Transferencia
+104,7,guarnicion,Papa asada,4,2026-09-29,C041,M,Morón,Transferencia
+104,8,guarnicion,Vegetales asados,2,2026-09-29,C041,M,Morón,Transferencia
+105,1,plato_principal,Milanesa napolitana,4,2026-09-29,C036,F,General San Martin,Transferencia
+105,2,plato_principal,Carne al horno,6,2026-09-29,C036,F,General San Martin,Transferencia
+105,3,plato_principal,Souffle de zapallitos,2,2026-09-29,C036,F,General San Martin,Transferencia
+105,4,plato_principal,Pollo con brocoli cremoso,3,2026-09-29,C036,F,General San Martin,Transferencia
+105,5,plato_principal,Bife,3,2026-09-29,C036,F,General San Martin,Transferencia
+105,6,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-09-29,C036,F,General San Martin,Transferencia
+105,7,plato_principal,Tarta de humita y queso,2,2026-09-29,C036,F,General San Martin,Transferencia
+105,8,plato_principal,"Tarta de jamon, queso y huevo",4,2026-09-29,C036,F,General San Martin,Transferencia
+105,9,plato_principal,Tarta de brocoli y queso,4,2026-09-29,C036,F,General San Martin,Transferencia
+105,10,guarnicion,Croqueta de brocoli,4,2026-09-29,C036,F,General San Martin,Transferencia
+105,11,guarnicion,Papa asada,3,2026-09-29,C036,F,General San Martin,Transferencia
+105,12,guarnicion,Vegetales asados,3,2026-09-29,C036,F,General San Martin,Transferencia
+105,13,guarnicion,Zanahoria y huevo,1,2026-09-29,C036,F,General San Martin,Transferencia
+105,14,guarnicion,Revuelto de zapallitos,2,2026-09-29,C036,F,General San Martin,Transferencia
+106,1,plato_principal,Pollo al horno,6,2026-09-30,C018,M,CABA,Tarjeta
+106,2,plato_principal,Pollo al verdeo,6,2026-09-30,C018,M,CABA,Tarjeta
+106,3,plato_principal,Cerdo a la barbacoa,2,2026-09-30,C018,M,CABA,Tarjeta
+106,4,plato_principal,Milanesa napolitana,4,2026-09-30,C018,M,CABA,Tarjeta
+106,5,plato_principal,"Lasaña de verdura, ricota, jamon y queso",2,2026-09-30,C018,M,CABA,Tarjeta
+106,6,plato_principal,Guiso de lentejas con carne,3,2026-09-30,C018,M,CABA,Tarjeta
+106,7,plato_principal,"Tarta de jamon, queso y huevo",3,2026-09-30,C018,M,CABA,Tarjeta
+106,8,plato_principal,Tarta de acelga y queso,2,2026-09-30,C018,M,CABA,Tarjeta
+106,9,plato_principal,Filet de merluza al horno,2,2026-09-30,C018,M,CABA,Tarjeta
+106,10,guarnicion,Papa y batata,6,2026-09-30,C018,M,CABA,Tarjeta
+106,11,guarnicion,Papa asada,6,2026-09-30,C018,M,CABA,Tarjeta
+106,12,guarnicion,Batata asada,2,2026-09-30,C018,M,CABA,Tarjeta
+106,13,guarnicion,Pure de calabaza,2,2026-09-30,C018,M,CABA,Tarjeta
+107,1,plato_principal,"Wok de vegetales, arroz y pollo",4,2026-10-02,C038,M,CABA,Transferencia
+107,2,plato_principal,Pollo al verdeo,4,2026-10-02,C038,M,CABA,Transferencia
+107,3,plato_principal,Zapallito relleno de carne y queso,4,2026-10-02,C038,M,CABA,Transferencia
+107,4,plato_principal,Cerdo a la barbacoa,4,2026-10-02,C038,M,CABA,Transferencia
+107,5,plato_principal,Tarta de atun y zapallitos,4,2026-10-02,C038,M,CABA,Transferencia
+107,6,plato_principal,"Tarta de jamon, queso y huevo",4,2026-10-02,C038,M,CABA,Transferencia
+107,7,plato_principal,Bife,4,2026-10-02,C038,M,CABA,Transferencia
+107,8,plato_principal,Tortilla de papa,2,2026-10-02,C038,M,CABA,Transferencia
+107,9,guarnicion,Papa asada,8,2026-10-02,C038,M,CABA,Transferencia
+107,10,guarnicion,Pure de calabaza,4,2026-10-02,C038,M,CABA,Transferencia
+107,11,guarnicion,Batata asada,4,2026-10-02,C038,M,CABA,Transferencia
+108,1,plato_principal,Pollo al horno,2,2026-10-02,C006,F,General San Martin,Transferencia
+108,2,plato_principal,"Wok de vegetales, arroz y pollo",2,2026-10-02,C006,F,General San Martin,Transferencia
+108,3,plato_principal,Zapallito relleno de carne y queso,2,2026-10-02,C006,F,General San Martin,Transferencia
+108,4,plato_principal,"Lasaña de verdura, ricota, jamon y queso",2,2026-10-02,C006,F,General San Martin,Transferencia
+108,5,plato_principal,Canelones de verdura y ricota,2,2026-10-02,C006,F,General San Martin,Transferencia
+108,6,plato_principal,Lasaña de berenjena,2,2026-10-02,C006,F,General San Martin,Transferencia
+108,7,plato_principal,Crepes de puerro y queso,2,2026-10-02,C006,F,General San Martin,Transferencia
+108,8,guarnicion,Papa y batata,2,2026-10-02,C006,F,General San Martin,Transferencia
+108,9,guarnicion,Vegetales asados,2,2026-10-02,C006,F,General San Martin,Transferencia
+109,1,plato_principal,Tarta de brocoli y queso,2,2026-10-01,C004,M,San Miguel,Transferencia
+109,2,plato_principal,Tarta de humita y queso,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,3,plato_principal,Guiso de lentejas con carne,2,2026-10-01,C004,M,San Miguel,Transferencia
+109,4,plato_principal,"Guiso de verdura, carne y pasta",1,2026-10-01,C004,M,San Miguel,Transferencia
+109,5,plato_principal,Pollo a la toscana,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,6,plato_principal,Pastel de bondiola y batata,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,7,plato_principal,Albondiga de pollo al verdeo,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,8,plato_principal,Estofado de osobuco,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,9,plato_principal,Tortilla de papa,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,10,plato_principal,Papa asada rellena de espinaca,2,2026-10-01,C004,M,San Miguel,Transferencia
+109,11,plato_principal,Guiso de verdura y pasta,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,12,guarnicion,Pasta,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,13,guarnicion,Batata asada,1,2026-10-01,C004,M,San Miguel,Transferencia
+109,14,guarnicion,Papa asada,1,2026-10-01,C004,M,San Miguel,Transferencia
+110,1,plato_principal,Pollo al horno,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,2,plato_principal,"Wok de vegetales, arroz y pollo",1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,3,plato_principal,Pollo al verdeo,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,4,plato_principal,Pastel de papa,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,5,plato_principal,Zapallito relleno de carne y queso,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,6,plato_principal,Cerdo a la barbacoa,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,7,plato_principal,Churrasquito de bondiola,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,8,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,9,plato_principal,Milanesa napolitana,2,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,10,plato_principal,Tortilla de papa,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,11,plato_principal,Pollo grillado,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,12,plato_principal,"Lasaña de verdura, ricota, jamon y queso",1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,13,plato_principal,Guiso de lentejas con carne,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,14,plato_principal,Canelones de verdura y ricota,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,15,guarnicion,Papa y batata,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,16,guarnicion,Papa asada,2,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,17,guarnicion,Pure de calabaza,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,18,guarnicion,Batata asada,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,19,guarnicion,Espinaca gratinada con salsa blanca,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+110,20,guarnicion,Milhoja de papa,1,2026-10-03,C005,F,3 de Febrero,Transferencia
+111,1,plato_principal,Pastel de papa,1,2026-10-05,C013,F,CABA,Transferencia
+111,2,plato_principal,Guiso de lentejas con carne,2,2026-10-05,C013,F,CABA,Transferencia
+111,3,plato_principal,Tortilla de papa,1,2026-10-05,C013,F,CABA,Transferencia
+111,4,plato_principal,Cerdo a la barbacoa,1,2026-10-05,C013,F,CABA,Transferencia
+111,5,plato_principal,Lasaña de berenjena,1,2026-10-05,C013,F,CABA,Transferencia
+111,6,plato_principal,Pasta con salsa de espinaca y pollo,1,2026-10-05,C013,F,CABA,Transferencia
+111,7,plato_principal,Pastel de pollo y calabaza con queso,1,2026-10-05,C013,F,CABA,Transferencia
+111,8,plato_principal,Crepes de puerro y queso,1,2026-10-05,C013,F,CABA,Transferencia
+111,9,plato_principal,Tarta de brocoli y queso,1,2026-10-05,C013,F,CABA,Transferencia
+111,10,plato_principal,Tarta de acelga y queso,1,2026-10-05,C013,F,CABA,Transferencia
+111,11,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-10-05,C013,F,CABA,Transferencia
+111,12,plato_principal,"Tarta de jamon, queso y huevo",2,2026-10-05,C013,F,CABA,Transferencia
+111,13,guarnicion,Batata asada,1,2026-10-05,C013,F,CABA,Transferencia
+112,1,plato_principal,Milanesa napolitana,2,2026-10-02,C015,F,Vicente Lopez,Transferencia
+112,2,plato_principal,"Guiso de verdura, carne y pasta",1,2026-10-02,C015,F,Vicente Lopez,Transferencia
+112,3,plato_principal,Pollo grillado,2,2026-10-02,C015,F,Vicente Lopez,Transferencia
+112,4,plato_principal,Churrasquito de bondiola,1,2026-10-02,C015,F,Vicente Lopez,Transferencia
+112,5,plato_principal,Morron relleno de carne y queso,2,2026-10-02,C015,F,Vicente Lopez,Transferencia
+112,6,plato_principal,Zapallito relleno de carne y queso,2,2026-10-02,C015,F,Vicente Lopez,Transferencia
+113,1,plato_principal,"Wok de vegetales, arroz y pollo",3,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,2,plato_principal,Milanesa napolitana,6,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,3,plato_principal,Bife,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,4,plato_principal,Guiso de lentejas con carne,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,5,plato_principal,Cerdo a la barbacoa,3,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,6,plato_principal,Pollo grillado,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,7,plato_principal,Pollo al verdeo,2,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,8,plato_principal,"Tarta de calabaza, puerro y queso",1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,9,plato_principal,Pasta con salsa de espinaca y pollo,2,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,10,plato_principal,Pollo al horno,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,11,guarnicion,Milhoja de papa,2,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,12,guarnicion,Papa asada,6,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,13,guarnicion,Croqueta de zanahoria y zucchini,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,14,guarnicion,Batata asada,3,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,15,guarnicion,Vegetales asados,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+113,16,guarnicion,Papa y batata,1,2026-10-03,C040,F,Vicente Lopez,Transferencia
+114,1,plato_principal,Pastel de papa,2,2026-10-07,C011,M,CABA,Transferencia
+114,2,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-10-07,C011,M,CABA,Transferencia
+114,3,plato_principal,Bife a la criolla,2,2026-10-07,C011,M,CABA,Transferencia
+114,4,plato_principal,Matambre de cerdo a la pizza,2,2026-10-07,C011,M,CABA,Transferencia
+114,5,plato_principal,Guiso de lentejas con carne,2,2026-10-07,C011,M,CABA,Transferencia
+114,6,plato_principal,Cerdo a la barbacoa,2,2026-10-07,C011,M,CABA,Transferencia
+114,7,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-10-07,C011,M,CABA,Transferencia
+114,8,plato_principal,Milanesa napolitana,1,2026-10-07,C011,M,CABA,Transferencia
+114,9,guarnicion,Papa asada,2,2026-10-07,C011,M,CABA,Transferencia
+114,10,guarnicion,Papa frita,2,2026-10-07,C011,M,CABA,Transferencia
+114,11,guarnicion,Batata asada,2,2026-10-07,C011,M,CABA,Transferencia
+114,12,guarnicion,Pure de calabaza,1,2026-10-07,C011,M,CABA,Transferencia
+115,1,plato_principal,Pastel de papa,2,2026-10-08,C017,M,CABA,Transferencia
+115,2,plato_principal,Cerdo a la cerveza,3,2026-10-08,C017,M,CABA,Transferencia
+115,3,plato_principal,Pastel de bondiola y batata,2,2026-10-08,C017,M,CABA,Transferencia
+115,4,plato_principal,Pollo al limon,2,2026-10-08,C017,M,CABA,Transferencia
+115,5,plato_principal,Croqueta de pollo y espinaca,1,2026-10-08,C017,M,CABA,Transferencia
+116,1,plato_principal,Pollo a la miel y mostaza,2,2026-10-05,C009,F,3 de Febrero,Transferencia
+116,2,plato_principal,"Wok de vegetales, arroz y cerdo",2,2026-10-05,C009,F,3 de Febrero,Transferencia
+116,3,plato_principal,Tortilla de papa,2,2026-10-05,C009,F,3 de Febrero,Transferencia
+116,4,plato_principal,Bife,2,2026-10-05,C009,F,3 de Febrero,Transferencia
+116,5,plato_principal,Croqueta de garbanzo y zanahoria,2,2026-10-05,C009,F,3 de Febrero,Transferencia
+116,6,guarnicion,Vegetales asados,4,2026-10-05,C009,F,3 de Febrero,Transferencia
+117,1,plato_principal,Pastel de bondiola y batata,1,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,2,plato_principal,Pastel de papa,2,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,3,plato_principal,Morron relleno de carne y queso,1,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,4,plato_principal,Croqueta de pollo y espinaca,1,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,5,plato_principal,Souffle de zapallitos,1,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,6,plato_principal,Milanesa napolitana,4,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,7,plato_principal,Tarta de atun y zapallitos,2,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,8,plato_principal,"Tarta de jamon, queso y huevo",2,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,9,guarnicion,Batata asada,1,2026-10-06,C034,M,3 de Febrero,Transferencia
+117,10,guarnicion,Vegetales asados,4,2026-10-06,C034,M,3 de Febrero,Transferencia
+118,1,plato_principal,Pollo al horno,5,2026-05-21,C015,F,Vicente Lopez,Transferencia
+118,2,plato_principal,Milanesa napolitana,5,2026-05-21,C015,F,Vicente Lopez,Transferencia
+119,1,plato_principal,Milanesa napolitana,4,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,2,plato_principal,Pollo al horno,4,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,3,plato_principal,Bife,2,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,4,plato_principal,Pollo a la portuguesa,1,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,5,plato_principal,Croqueta de espinaca,1,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,6,plato_principal,Tarta de brocoli y queso,1,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,7,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-06-09,C015,F,Vicente Lopez,Transferencia
+119,8,guarnicion,Papa asada,1,2026-06-09,C015,F,Vicente Lopez,Transferencia
+120,1,plato_principal,Pollo al verdeo,1,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,2,plato_principal,Pollo al limon,1,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,3,plato_principal,Milanesa napolitana,2,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,4,plato_principal,Guiso de lentejas con carne,1,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,5,plato_principal,Bunuelo de acelga,1,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,6,plato_principal,Tarta de atun y zapallitos,1,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,7,plato_principal,Tarta de brocoli y queso,1,2026-07-27,C015,F,Vicente Lopez,Transferencia
+120,8,plato_principal,Pollo al horno,2,2026-07-27,C015,F,Vicente Lopez,Transferencia
+121,1,plato_principal,Pollo al horno,3,2026-08-16,C015,F,Vicente Lopez,Transferencia
+121,2,plato_principal,Pollo grillado,2,2026-08-16,C015,F,Vicente Lopez,Transferencia
+121,3,plato_principal,Milanesa napolitana,5,2026-08-16,C015,F,Vicente Lopez,Transferencia
+122,1,plato_principal,Pastel de bondiola y batata,1,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,2,plato_principal,Pastel de papa,2,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,3,plato_principal,Morron relleno de carne y queso,1,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,4,plato_principal,Croqueta de pollo y espinaca,1,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,5,plato_principal,Souffle de zapallitos,1,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,6,plato_principal,Milanesa napolitana,4,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,7,plato_principal,Tarta de atun y zapallitos,3,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,8,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,9,guarnicion,Batata asada,1,2026-10-13,C034,M,3 de Febrero,Transferencia
+122,10,guarnicion,Vegetales asados,4,2026-10-13,C034,M,3 de Febrero,Transferencia
+123,1,plato_principal,Zapallito relleno de carne y queso,2,2026-10-09,C021,F,Pilar,Transferencia
+123,2,plato_principal,"Budin de calabaza, espinaca y queso",2,2026-10-09,C021,F,Pilar,Transferencia
+123,3,plato_principal,Milanesa napolitana,2,2026-10-09,C021,F,Pilar,Transferencia
+123,4,plato_principal,Bife,2,2026-10-09,C021,F,Pilar,Transferencia
+123,5,plato_principal,Milhoja de vegetales y queso,2,2026-10-09,C021,F,Pilar,Transferencia
+123,6,plato_principal,Guiso de lentejas con carne,2,2026-10-09,C021,F,Pilar,Transferencia
+123,7,plato_principal,Canelones de verdura y ricota,2,2026-10-09,C021,F,Pilar,Transferencia
+123,8,plato_principal,Pastel de pollo y calabaza con queso,2,2026-10-09,C021,F,Pilar,Transferencia
+123,9,plato_principal,Crepes de puerro y queso,2,2026-10-09,C021,F,Pilar,Transferencia
+123,10,plato_principal,Tarta de atun y zapallitos,1,2026-10-09,C021,F,Pilar,Transferencia
+123,11,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-10-09,C021,F,Pilar,Transferencia
+123,12,plato_principal,Tarta de brocoli y queso,1,2026-10-09,C021,F,Pilar,Transferencia
+123,13,guarnicion,Pure de calabaza,2,2026-10-09,C021,F,Pilar,Transferencia
+123,14,guarnicion,Coliflor salteado,2,2026-10-09,C021,F,Pilar,Transferencia
+124,1,plato_principal,Costillita de cerdo al limon,2,2026-10-13,C002,F,CABA,Transferencia
+124,2,plato_principal,Cerdo a la barbacoa,3,2026-10-13,C002,F,CABA,Transferencia
+124,3,plato_principal,Bife,2,2026-10-13,C002,F,CABA,Transferencia
+124,4,plato_principal,Pollo al limon con miel,2,2026-10-13,C002,F,CABA,Transferencia
+124,5,plato_principal,Milanesa napolitana,4,2026-10-13,C002,F,CABA,Transferencia
+124,6,plato_principal,Medallon de carne con queso,2,2026-10-13,C002,F,CABA,Transferencia
+124,7,plato_principal,Pollo al horno,2,2026-10-13,C002,F,CABA,Transferencia
+124,8,plato_principal,Carne al horno,5,2026-10-13,C002,F,CABA,Transferencia
+124,9,plato_principal,Pollo al verdeo,3,2026-10-13,C002,F,CABA,Transferencia
+124,10,plato_principal,Pastel de bondiola y calabaza,2,2026-10-13,C002,F,CABA,Transferencia
+124,11,plato_principal,Pollo a la toscana,3,2026-10-13,C002,F,CABA,Transferencia
+124,12,guarnicion,Pure de calabaza,4,2026-10-13,C002,F,CABA,Transferencia
+124,13,guarnicion,Batata asada,3,2026-10-13,C002,F,CABA,Transferencia
+124,14,guarnicion,Milhoja de papa,2,2026-10-13,C002,F,CABA,Transferencia
+124,15,guarnicion,Calabaza asada,2,2026-10-13,C002,F,CABA,Transferencia
+124,16,guarnicion,Papa asada,4,2026-10-13,C002,F,CABA,Transferencia
+124,17,guarnicion,Vegetales asados,7,2026-10-13,C002,F,CABA,Transferencia
+125,1,plato_principal,Pollo grillado,3,2026-10-12,C036,F,General San Martin,Transferencia
+125,2,plato_principal,Milanesa napolitana,7,2026-10-12,C036,F,General San Martin,Transferencia
+125,3,plato_principal,Bife,3,2026-10-12,C036,F,General San Martin,Transferencia
+125,4,plato_principal,Souffle de espinaca y ricota con queso,3,2026-10-12,C036,F,General San Martin,Transferencia
+125,5,plato_principal,Churrasquito de bondiola,3,2026-10-12,C036,F,General San Martin,Transferencia
+125,6,plato_principal,"Wok de vegetales, arroz y pollo",2,2026-10-12,C036,F,General San Martin,Transferencia
+125,7,guarnicion,Papa asada,2,2026-10-12,C036,F,General San Martin,Transferencia
+125,8,guarnicion,Zanahoria y huevo,1,2026-10-12,C036,F,General San Martin,Transferencia
+125,9,guarnicion,Brocoli al vapor,4,2026-10-12,C036,F,General San Martin,Transferencia
+125,10,guarnicion,Pure de papa,3,2026-10-12,C036,F,General San Martin,Transferencia
+125,11,guarnicion,Croqueta de espinaca,3,2026-10-12,C036,F,General San Martin,Transferencia
+125,12,guarnicion,Espinaca y huevo,3,2026-10-12,C036,F,General San Martin,Transferencia
+126,1,plato_principal,Pastel de papa,1,2026-10-09,C019,F,CABA,Transferencia
+126,2,plato_principal,Zapallito relleno de carne y queso,1,2026-10-09,C019,F,CABA,Transferencia
+126,3,plato_principal,Milanesa napolitana,1,2026-10-09,C019,F,CABA,Transferencia
+126,4,plato_principal,Tortilla de acelga,1,2026-10-09,C019,F,CABA,Transferencia
+126,5,plato_principal,Filet de merluza al horno,1,2026-10-09,C019,F,CABA,Transferencia
+126,6,plato_principal,Pastel de pollo y calabaza con queso,1,2026-10-09,C019,F,CABA,Transferencia
+126,7,plato_principal,Crepes de puerro y queso,1,2026-10-09,C019,F,CABA,Transferencia
+126,8,plato_principal,"Wok de vegetales, arroz y pollo",1,2026-10-09,C019,F,CABA,Transferencia
+126,9,plato_principal,Bife,2,2026-10-09,C019,F,CABA,Transferencia
+126,10,guarnicion,Milhoja de papa,1,2026-10-09,C019,F,CABA,Transferencia
+126,11,guarnicion,Croqueta de zanahoria y zucchini,1,2026-10-09,C019,F,CABA,Transferencia
+126,12,guarnicion,Vegetales asados,1,2026-10-09,C019,F,CABA,Transferencia
+126,13,guarnicion,Revuelto de zapallitos,1,2026-10-09,C019,F,CABA,Transferencia
+127,1,plato_principal,Churrasquito de bondiola,2,2026-10-08,C031,F,Morón,Efectivo
+127,2,plato_principal,Carne al horno,2,2026-10-08,C031,F,Morón,Efectivo
+127,3,plato_principal,Milanesa napolitana,1,2026-10-08,C031,F,Morón,Efectivo
+127,4,plato_principal,Tortilla de papa,1,2026-10-08,C031,F,Morón,Efectivo
+127,5,plato_principal,Bife a la criolla,1,2026-10-08,C031,F,Morón,Efectivo
+127,6,plato_principal,Matambre de cerdo a la pizza,2,2026-10-08,C031,F,Morón,Efectivo
+127,7,plato_principal,Canelones de verdura y ricota,1,2026-10-08,C031,F,Morón,Efectivo
+127,8,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-08,C031,F,Morón,Efectivo
+127,9,plato_principal,Bife,2,2026-10-08,C031,F,Morón,Efectivo
+127,10,plato_principal,Guiso de lentejas con carne,1,2026-10-08,C031,F,Morón,Efectivo
+127,11,guarnicion,Pure de batata,2,2026-10-08,C031,F,Morón,Efectivo
+127,12,guarnicion,Vegetales asados,2,2026-10-08,C031,F,Morón,Efectivo
+127,13,guarnicion,Lechuga y tomate,1,2026-10-08,C031,F,Morón,Efectivo
+127,14,guarnicion,Zanahoria y huevo,1,2026-10-08,C031,F,Morón,Efectivo
+127,15,guarnicion,Papa frita,1,2026-10-08,C031,F,Morón,Efectivo
+128,1,plato_principal,Pollo a la toscana,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,2,plato_principal,Bife a la criolla,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,3,plato_principal,Pastel de papa,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,4,plato_principal,Pan de carne,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,5,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,6,plato_principal,Tortilla de acelga,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,7,plato_principal,Souffle de zapallitos,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,8,plato_principal,Milanesa napolitana,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,9,plato_principal,Tortilla de papa,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,10,plato_principal,Canelones de verdura y ricota,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,11,guarnicion,Papa asada,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+128,12,guarnicion,Calabaza asada,1,2026-10-13,C039,M,Vicente Lopez,Transferencia
+129,1,plato_principal,Carne al horno,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,2,plato_principal,Pechito de cerdo al horno,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,3,plato_principal,Canelones de verdura y ricota,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,4,plato_principal,Noquis de calabaza,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,5,plato_principal,Crepes de puerro y queso,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,6,plato_principal,Filet de merluza al horno,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,7,plato_principal,Solomillo a la mostaza,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,8,guarnicion,Vegetales asados,4,2026-10-15,C006,F,General San Martin,Transferencia
+129,9,guarnicion,Calabaza asada,2,2026-10-15,C006,F,General San Martin,Transferencia
+129,10,guarnicion,Batata asada,2,2026-10-15,C006,F,General San Martin,Transferencia
+130,1,plato_principal,Guiso de lentejas con carne,2,2026-10-18,C011,M,CABA,Transferencia
+130,2,plato_principal,Carne al horno,2,2026-10-18,C011,M,CABA,Transferencia
+130,3,plato_principal,Noquis de calabaza,1,2026-10-18,C011,M,CABA,Transferencia
+130,4,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-18,C011,M,CABA,Transferencia
+130,5,plato_principal,Cerdo a la barbacoa,2,2026-10-18,C011,M,CABA,Transferencia
+130,6,plato_principal,Bife a la criolla,2,2026-10-18,C011,M,CABA,Transferencia
+130,7,plato_principal,Matambre de cerdo a la pizza,2,2026-10-18,C011,M,CABA,Transferencia
+130,8,plato_principal,Pollo a la toscana,2,2026-10-18,C011,M,CABA,Transferencia
+130,9,guarnicion,Vegetales asados,2,2026-10-18,C011,M,CABA,Transferencia
+130,10,guarnicion,Batata asada,2,2026-10-18,C011,M,CABA,Transferencia
+130,11,guarnicion,Papa asada,2,2026-10-18,C011,M,CABA,Transferencia
+130,12,guarnicion,Papa frita,2,2026-10-18,C011,M,CABA,Transferencia
+130,13,guarnicion,Pasta,2,2026-10-18,C011,M,CABA,Transferencia
+131,1,plato_principal,Cerdo a la barbacoa,2,2026-10-16,C010,F,General San Martin,Transferencia
+131,2,plato_principal,Churrasquito de bondiola,1,2026-10-16,C010,F,General San Martin,Transferencia
+131,3,plato_principal,Carne al horno,1,2026-10-16,C010,F,General San Martin,Transferencia
+131,4,plato_principal,Tortilla de acelga,1,2026-10-16,C010,F,General San Martin,Transferencia
+131,5,plato_principal,Pollo al verdeo,4,2026-10-16,C010,F,General San Martin,Transferencia
+131,6,plato_principal,Agnolottis de calabaza y queso,2,2026-10-16,C010,F,General San Martin,Transferencia
+131,7,plato_principal,Canelones de verdura y ricota,2,2026-10-16,C010,F,General San Martin,Transferencia
+131,8,plato_principal,Papa asada rellena de espinaca,1,2026-10-16,C010,F,General San Martin,Transferencia
+131,9,guarnicion,Batata asada,2,2026-10-16,C010,F,General San Martin,Transferencia
+131,10,guarnicion,Milhoja de papa,1,2026-10-16,C010,F,General San Martin,Transferencia
+131,11,guarnicion,Vegetales asados,1,2026-10-16,C010,F,General San Martin,Transferencia
+131,12,guarnicion,Croqueta de zanahoria y zucchini,4,2026-10-16,C010,F,General San Martin,Transferencia
+132,1,plato_principal,Tarta de brocoli y queso,2,2026-10-17,C004,M,San Miguel,Transferencia
+132,2,plato_principal,Tarta de humita y queso,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,3,plato_principal,Guiso de lentejas con carne,2,2026-10-17,C004,M,San Miguel,Transferencia
+132,4,plato_principal,"Guiso de verdura, carne y pasta",1,2026-10-17,C004,M,San Miguel,Transferencia
+132,5,plato_principal,Pollo a la toscana,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,6,plato_principal,Pastel de bondiola y batata,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,7,plato_principal,Albondiga de pollo al verdeo,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,8,plato_principal,Estofado de osobuco,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,9,plato_principal,Tortilla de papa,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,10,plato_principal,Papa asada rellena de espinaca,2,2026-10-17,C004,M,San Miguel,Transferencia
+132,11,plato_principal,Guiso de verdura y pasta,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,12,guarnicion,Pasta,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,13,guarnicion,Batata asada,1,2026-10-17,C004,M,San Miguel,Transferencia
+132,14,guarnicion,Papa asada,1,2026-10-17,C004,M,San Miguel,Transferencia
+133,1,plato_principal,Matambrito de pollo relleno,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,2,plato_principal,Carne al horno,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,3,plato_principal,Bife,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,4,plato_principal,Guiso de lentejas con carne,4,2026-10-20,C026,F,San Miguel,Efectivo
+133,5,plato_principal,Albondiga de pollo al verdeo,3,2026-10-20,C026,F,San Miguel,Efectivo
+133,6,plato_principal,Pollo al horno,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,7,plato_principal,Filet de merluza al horno,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,8,plato_principal,Tarta de atun y zapallitos,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,9,plato_principal,Tarta de humita y queso,2,2026-10-20,C026,F,San Miguel,Efectivo
+133,10,guarnicion,Vegetales asados,4,2026-10-20,C026,F,San Miguel,Efectivo
+133,11,guarnicion,Pure de calabaza,2,2026-10-20,C026,F,San Miguel,Efectivo
+134,1,plato_principal,Pollo a la toscana,1,2026-10-20,C022,M,CABA,Transferencia
+134,2,plato_principal,Pollo al verdeo,1,2026-10-20,C022,M,CABA,Transferencia
+134,3,plato_principal,Carne al horno,1,2026-10-20,C022,M,CABA,Transferencia
+134,4,plato_principal,Tortilla de acelga,1,2026-10-20,C022,M,CABA,Transferencia
+134,5,plato_principal,Tortilla de papa,1,2026-10-20,C022,M,CABA,Transferencia
+134,6,plato_principal,Milanesa napolitana,1,2026-10-20,C022,M,CABA,Transferencia
+134,7,plato_principal,Guiso de lentejas con carne,2,2026-10-20,C022,M,CABA,Transferencia
+134,8,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-10-20,C022,M,CABA,Transferencia
+134,9,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-20,C022,M,CABA,Transferencia
+134,10,plato_principal,Tarta de brocoli y queso,1,2026-10-20,C022,M,CABA,Transferencia
+134,11,plato_principal,Tarta de humita y queso,1,2026-10-20,C022,M,CABA,Transferencia
+134,12,plato_principal,Tarta de acelga y queso,1,2026-10-20,C022,M,CABA,Transferencia
+134,13,plato_principal,Albondiga de pollo al verdeo,1,2026-10-20,C022,M,CABA,Transferencia
+134,14,guarnicion,Pasta,1,2026-10-20,C022,M,CABA,Transferencia
+134,15,guarnicion,Papa asada,1,2026-10-20,C022,M,CABA,Transferencia
+134,16,guarnicion,Vegetales asados,1,2026-10-20,C022,M,CABA,Transferencia
+135,1,plato_principal,Crepes de puerro y queso,2,2026-10-21,C036,F,General San Martin,Transferencia
+135,2,plato_principal,Milanesa napolitana,8,2026-10-21,C036,F,General San Martin,Transferencia
+135,3,plato_principal,Carne al horno,3,2026-10-21,C036,F,General San Martin,Transferencia
+135,4,plato_principal,Pollo grillado,3,2026-10-21,C036,F,General San Martin,Transferencia
+135,5,plato_principal,Pollo con brocoli cremoso,3,2026-10-21,C036,F,General San Martin,Transferencia
+135,6,plato_principal,"Tarta de jamon, queso y huevo",2,2026-10-21,C036,F,General San Martin,Transferencia
+135,7,guarnicion,Papa asada,4,2026-10-21,C036,F,General San Martin,Transferencia
+135,8,guarnicion,Vegetales asados,3,2026-10-21,C036,F,General San Martin,Transferencia
+135,9,guarnicion,Arroz blanco,4,2026-10-21,C036,F,General San Martin,Transferencia
+135,10,guarnicion,Milhoja de papa,3,2026-10-21,C036,F,General San Martin,Transferencia
+136,1,plato_principal,Tortilla de papa,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,2,plato_principal,Pollo al limon con miel,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,3,plato_principal,Crepes de puerro y queso,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,4,plato_principal,Pollo al horno,2,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,5,plato_principal,Guiso de bondiola,2,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,6,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,7,plato_principal,Zapallito relleno de carne y queso,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,8,plato_principal,Carne al horno,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,9,guarnicion,Calabaza asada,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,10,guarnicion,Vegetales asados,3,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+136,11,guarnicion,Brocoli salteado,1,2026-10-19,C037,F,Vicente Lopez,Tarjeta
+137,1,plato_principal,Pollo a la toscana,1,2026-10-18,C013,F,CABA,Transferencia
+137,2,plato_principal,Matambrito de pollo relleno,1,2026-10-18,C013,F,CABA,Transferencia
+137,3,plato_principal,Carne al horno,1,2026-10-18,C013,F,CABA,Transferencia
+137,4,plato_principal,Tortilla de acelga,1,2026-10-18,C013,F,CABA,Transferencia
+137,5,plato_principal,Milanesa napolitana,2,2026-10-18,C013,F,CABA,Transferencia
+137,6,plato_principal,Milhoja de vegetales y queso,1,2026-10-18,C013,F,CABA,Transferencia
+137,7,plato_principal,Guiso de lentejas con carne,1,2026-10-18,C013,F,CABA,Transferencia
+137,8,plato_principal,Canelones de verdura y ricota,1,2026-10-18,C013,F,CABA,Transferencia
+137,9,plato_principal,Noquis de calabaza,1,2026-10-18,C013,F,CABA,Transferencia
+137,10,plato_principal,Crepes de puerro y queso,1,2026-10-18,C013,F,CABA,Transferencia
+137,11,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-10-18,C013,F,CABA,Transferencia
+137,12,plato_principal,Tarta de brocoli y queso,1,2026-10-18,C013,F,CABA,Transferencia
+137,13,plato_principal,Tarta de acelga y queso,1,2026-10-18,C013,F,CABA,Transferencia
+137,14,guarnicion,Pasta,1,2026-10-18,C013,F,CABA,Transferencia
+137,15,guarnicion,Vegetales asados,1,2026-10-18,C013,F,CABA,Transferencia
+138,1,plato_principal,Croqueta de pollo y espinaca,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,2,plato_principal,Guiso de lentejas con carne,1,2026-10-25,C016,F,La Matanza,Transferencia
+138,3,plato_principal,Papa asada rellena de espinaca,1,2026-10-25,C016,F,La Matanza,Transferencia
+138,4,plato_principal,Bunuelo de acelga,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,5,plato_principal,Pastel de bondiola y batata,1,2026-10-25,C016,F,La Matanza,Transferencia
+138,6,plato_principal,Pollo al verdeo,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,7,plato_principal,Pollo al ajillo,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,8,plato_principal,Canelones de verdura y ricota,1,2026-10-25,C016,F,La Matanza,Transferencia
+138,9,plato_principal,Albondiga de carne,1,2026-10-25,C016,F,La Matanza,Transferencia
+138,10,plato_principal,Pastel de papa,1,2026-10-25,C016,F,La Matanza,Transferencia
+138,11,guarnicion,Vegetales asados,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,12,guarnicion,Papa asada,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,13,guarnicion,Pure de calabaza,2,2026-10-25,C016,F,La Matanza,Transferencia
+138,14,guarnicion,Arroz blanco,1,2026-10-25,C016,F,La Matanza,Transferencia
+139,1,plato_principal,Pastel de bondiola y batata,1,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,2,plato_principal,Pastel de papa,2,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,3,plato_principal,Morron relleno de carne y queso,1,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,4,plato_principal,Croqueta de pollo y espinaca,1,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,5,plato_principal,Souffle de zapallitos,1,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,6,plato_principal,Milanesa napolitana,4,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,7,plato_principal,Tarta de atun y zapallitos,3,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,8,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,9,guarnicion,Batata asada,1,2026-10-26,C034,M,3 de Febrero,Transferencia
+139,10,guarnicion,Vegetales asados,4,2026-10-26,C034,M,3 de Febrero,Transferencia
+140,1,plato_principal,Pollo a la toscana,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,2,plato_principal,Matambrito de pollo relleno,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,3,plato_principal,Carne al horno,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,4,plato_principal,Solomillo a la mostaza,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,5,plato_principal,Milanesa napolitana,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,6,plato_principal,Tortilla de papa,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,7,plato_principal,Noquis de calabaza,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,8,plato_principal,Albondiga de pollo al verdeo,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,9,plato_principal,Tarta de atun y zapallitos,3,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,10,plato_principal,"Tarta de jamon, queso y huevo",2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,11,guarnicion,Pasta,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,12,guarnicion,Vegetales asados,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+140,13,guarnicion,Batata asada,2,2026-10-21,C014,F,Vicente Lopez,Transferencia
+141,1,plato_principal,Matambrito de pollo relleno,1,2026-10-26,C031,F,Morón,Efectivo
+141,2,plato_principal,Pollo al verdeo,1,2026-10-26,C031,F,Morón,Efectivo
+141,3,plato_principal,Pechito de cerdo al horno,1,2026-10-26,C031,F,Morón,Efectivo
+141,4,plato_principal,Solomillo a la mostaza,1,2026-10-26,C031,F,Morón,Efectivo
+141,5,plato_principal,Milanesa napolitana,1,2026-10-26,C031,F,Morón,Efectivo
+141,6,plato_principal,Tortilla de papa,1,2026-10-26,C031,F,Morón,Efectivo
+141,7,plato_principal,Bife,2,2026-10-26,C031,F,Morón,Efectivo
+141,8,plato_principal,Pollo grillado,1,2026-10-26,C031,F,Morón,Efectivo
+141,9,plato_principal,Guiso de lentejas con carne,1,2026-10-26,C031,F,Morón,Efectivo
+141,10,plato_principal,Pollo al horno,1,2026-10-26,C031,F,Morón,Efectivo
+141,11,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-26,C031,F,Morón,Efectivo
+141,12,plato_principal,Crepes de puerro y queso,1,2026-10-26,C031,F,Morón,Efectivo
+141,13,plato_principal,Souffle de zapallitos,1,2026-10-26,C031,F,Morón,Efectivo
+141,14,guarnicion,Papa asada,1,2026-10-26,C031,F,Morón,Efectivo
+141,15,guarnicion,Vegetales asados,2,2026-10-26,C031,F,Morón,Efectivo
+141,16,guarnicion,Batata asada,1,2026-10-26,C031,F,Morón,Efectivo
+141,17,guarnicion,Ensalada mixta,1,2026-10-26,C031,F,Morón,Efectivo
+141,18,guarnicion,Zanahoria y huevo,1,2026-10-26,C031,F,Morón,Efectivo
+142,1,plato_principal,Carne al horno,2,2026-10-25,C009,F,3 de Febrero,Transferencia
+142,2,plato_principal,Solomillo a la mostaza,2,2026-10-25,C009,F,3 de Febrero,Transferencia
+142,3,plato_principal,Tortilla de acelga,2,2026-10-25,C009,F,3 de Febrero,Transferencia
+142,4,plato_principal,Milhoja de vegetales y queso,2,2026-10-25,C009,F,3 de Febrero,Transferencia
+142,5,plato_principal,Pollo al horno,2,2026-10-25,C009,F,3 de Febrero,Transferencia
+142,6,guarnicion,Vegetales asados,4,2026-10-25,C009,F,3 de Febrero,Transferencia
+142,7,guarnicion,Batata asada,2,2026-10-25,C009,F,3 de Febrero,Transferencia
+143,1,plato_principal,Guiso de lentejas con carne,2,2026-10-28,C011,M,CABA,Transferencia
+143,2,plato_principal,Carne al horno,2,2026-10-28,C011,M,CABA,Transferencia
+143,3,plato_principal,Noquis de calabaza,1,2026-10-28,C011,M,CABA,Transferencia
+143,4,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-28,C011,M,CABA,Transferencia
+143,5,plato_principal,Cerdo a la barbacoa,2,2026-10-28,C011,M,CABA,Transferencia
+143,6,plato_principal,Bife a la criolla,2,2026-10-28,C011,M,CABA,Transferencia
+143,7,plato_principal,Matambre de cerdo a la pizza,2,2026-10-28,C011,M,CABA,Transferencia
+143,8,plato_principal,Pollo a la toscana,2,2026-10-28,C011,M,CABA,Transferencia
+143,9,guarnicion,Vegetales asados,2,2026-10-28,C011,M,CABA,Transferencia
+143,10,guarnicion,Batata asada,2,2026-10-28,C011,M,CABA,Transferencia
+143,11,guarnicion,Papa asada,2,2026-10-28,C011,M,CABA,Transferencia
+143,12,guarnicion,Papa frita,2,2026-10-28,C011,M,CABA,Transferencia
+143,13,guarnicion,Pasta,2,2026-10-28,C011,M,CABA,Transferencia
+144,1,plato_principal,Tortilla de acelga,6,2026-10-23,C013,F,CABA,Transferencia
+144,2,plato_principal,Lasaña de berenjena,4,2026-10-23,C013,F,CABA,Transferencia
+144,3,plato_principal,Tarta de brocoli y queso,4,2026-10-23,C013,F,CABA,Transferencia
+145,1,plato_principal,Matambrito de pollo relleno,1,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,2,plato_principal,Pollo al verdeo,1,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,3,plato_principal,Milanesa napolitana,2,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,4,plato_principal,Tortilla de papa,2,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,5,plato_principal,Bife,2,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,6,plato_principal,Carne al horno,1,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,7,plato_principal,Pollo grillado,1,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,8,guarnicion,Papa frita,5,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,9,guarnicion,Papa asada,2,2026-10-21,C005,F,3 de Febrero,Transferencia
+145,10,guarnicion,Vegetales asados,1,2026-10-21,C005,F,3 de Febrero,Transferencia
+146,1,plato_principal,Pollo a la toscana,2,2026-10-27,C032,M,San Isidro,Tarjeta
+146,2,plato_principal,Matambrito de pollo relleno,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,3,plato_principal,Pollo al verdeo,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,4,plato_principal,Carne al horno,2,2026-10-27,C032,M,San Isidro,Tarjeta
+146,5,plato_principal,Solomillo a la mostaza,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,6,plato_principal,Tortilla de acelga,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,7,plato_principal,Souffle de zapallitos,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,8,plato_principal,Milanesa napolitana,2,2026-10-27,C032,M,San Isidro,Tarjeta
+146,9,plato_principal,Tortilla de papa,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,10,plato_principal,Bife,4,2026-10-27,C032,M,San Isidro,Tarjeta
+146,11,plato_principal,Pollo grillado,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,12,plato_principal,Canelones de verdura y ricota,3,2026-10-27,C032,M,San Isidro,Tarjeta
+146,13,plato_principal,Noquis de calabaza,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,14,guarnicion,Pasta,2,2026-10-27,C032,M,San Isidro,Tarjeta
+146,15,guarnicion,Revuelto de zapallitos,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,16,guarnicion,Papa asada,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,17,guarnicion,Vegetales asados,2,2026-10-27,C032,M,San Isidro,Tarjeta
+146,18,guarnicion,Batata asada,1,2026-10-27,C032,M,San Isidro,Tarjeta
+146,19,guarnicion,Pure de papa,2,2026-10-27,C032,M,San Isidro,Tarjeta
+146,20,guarnicion,Lechuga y tomate,4,2026-10-27,C032,M,San Isidro,Tarjeta
+146,21,guarnicion,Papa con perejil,1,2026-10-27,C032,M,San Isidro,Tarjeta
+147,1,plato_principal,Tarta de atun y zapallitos,3,2026-10-29,C028,F,San Fernando,Transferencia
+147,2,plato_principal,Tarta de calabaza y queso,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,3,plato_principal,"Tarta de jamon, queso y huevo",1,2026-10-29,C028,F,San Fernando,Transferencia
+147,4,plato_principal,Tarta de brocoli y queso,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,5,plato_principal,Tarta de humita y queso,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,6,plato_principal,Pastel de bondiola y batata,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,7,plato_principal,Pastel de pollo y calabaza con queso,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,8,plato_principal,Pollo a la toscana,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,9,plato_principal,Matambrito de pollo relleno,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,10,plato_principal,Albondiga de pollo al verdeo,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,11,plato_principal,Milanesa napolitana,3,2026-10-29,C028,F,San Fernando,Transferencia
+147,12,plato_principal,Bife,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,13,plato_principal,Filet de merluza al horno,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,14,plato_principal,Carne al horno,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,15,plato_principal,Pan de carne,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,16,plato_principal,Pechito de cerdo al horno,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,17,plato_principal,Tortilla de papa,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,18,plato_principal,Milhoja de vegetales y queso,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,19,plato_principal,Croqueta de pollo y espinaca,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,20,plato_principal,Canelones de verdura y ricota,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,21,guarnicion,Pasta,2,2026-10-29,C028,F,San Fernando,Transferencia
+147,22,guarnicion,Brocoli salteado,4,2026-10-29,C028,F,San Fernando,Transferencia
+147,23,guarnicion,Espinaca gratinada con salsa blanca,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,24,guarnicion,Croqueta de zanahoria y zucchini,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,25,guarnicion,Pure de calabaza,4,2026-10-29,C028,F,San Fernando,Transferencia
+147,26,guarnicion,Vegetales asados,3,2026-10-29,C028,F,San Fernando,Transferencia
+147,27,guarnicion,Milhoja de papa,1,2026-10-29,C028,F,San Fernando,Transferencia
+147,28,guarnicion,Pure de papa,1,2026-10-29,C028,F,San Fernando,Transferencia
+148,1,plato_principal,Tarta de brocoli y queso,2,2026-10-29,C004,M,San Miguel,Transferencia
+148,2,plato_principal,Tarta de humita y queso,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,3,plato_principal,Guiso de lentejas con carne,2,2026-10-29,C004,M,San Miguel,Transferencia
+148,4,plato_principal,"Guiso de verdura, carne y pasta",1,2026-10-29,C004,M,San Miguel,Transferencia
+148,5,plato_principal,Pollo a la toscana,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,6,plato_principal,Pastel de bondiola y batata,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,7,plato_principal,Albondiga de pollo al verdeo,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,8,plato_principal,Estofado de osobuco,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,9,plato_principal,Tortilla de papa,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,10,plato_principal,Papa asada rellena de espinaca,2,2026-10-29,C004,M,San Miguel,Transferencia
+148,11,plato_principal,Guiso de verdura y pasta,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,12,guarnicion,Pasta,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,13,guarnicion,Batata asada,1,2026-10-29,C004,M,San Miguel,Transferencia
+148,14,guarnicion,Papa asada,1,2026-10-29,C004,M,San Miguel,Transferencia
+149,1,plato_principal,"Wok de arroz yamani, vegetales y ternera",2,2026-10-31,C006,F,General San Martin,Transferencia
+149,2,plato_principal,Canelones de pollo y verdura,2,2026-10-31,C006,F,General San Martin,Transferencia
+149,3,plato_principal,Papa asada rellena de espinaca,2,2026-10-31,C006,F,General San Martin,Transferencia
+149,4,plato_principal,Pollo al limon con miel,2,2026-10-31,C006,F,General San Martin,Transferencia
+149,5,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-10-31,C006,F,General San Martin,Transferencia
+149,6,plato_principal,Cerdo a la barbacoa,2,2026-10-31,C006,F,General San Martin,Transferencia
+149,7,plato_principal,Tarta de brocoli y queso,1,2026-10-31,C006,F,General San Martin,Transferencia
+149,8,plato_principal,"Tarta de calabaza, puerro y queso",1,2026-10-31,C006,F,General San Martin,Transferencia
+149,9,guarnicion,Calabaza asada,2,2026-10-31,C006,F,General San Martin,Transferencia
+149,10,guarnicion,Batata asada,2,2026-10-31,C006,F,General San Martin,Transferencia
+150,1,plato_principal,Milanesa a la florentina,1,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,2,plato_principal,Pasta larga con estofado de carne,1,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,3,plato_principal,Milanesa napolitana,3,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,4,plato_principal,Tortilla de papa,1,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,5,plato_principal,Bife,2,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,6,plato_principal,Pollo grillado,2,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,7,guarnicion,Papa asada,5,2026-11-01,C005,F,3 de Febrero,Transferencia
+150,8,guarnicion,Papa frita,3,2026-11-01,C005,F,3 de Febrero,Transferencia
+151,1,plato_principal,Milhoja de vegetales y queso,4,2026-11-02,C013,F,CABA,Transferencia
+151,2,plato_principal,Guiso de lentejas con carne,3,2026-11-02,C013,F,CABA,Transferencia
+151,3,plato_principal,"Tarta de puerro, cebolla y queso",3,2026-11-02,C013,F,CABA,Transferencia
+151,4,plato_principal,Tortilla de acelga,4,2026-11-02,C013,F,CABA,Transferencia
+152,1,plato_principal,Matambrito de pollo relleno,2,2026-11-02,C009,F,3 de Febrero,Transferencia
+152,2,plato_principal,Carne al horno,2,2026-11-02,C009,F,3 de Febrero,Transferencia
+152,3,plato_principal,Tortilla de acelga,2,2026-11-02,C009,F,3 de Febrero,Transferencia
+152,4,plato_principal,Pollo grillado,2,2026-11-02,C009,F,3 de Febrero,Transferencia
+152,5,plato_principal,Pastel de pollo y calabaza con queso,2,2026-11-02,C009,F,3 de Febrero,Transferencia
+152,6,guarnicion,Vegetales asados,2,2026-11-02,C009,F,3 de Febrero,Transferencia
+153,1,plato_principal,"Wok de arroz yamani, vegetales y ternera",3,2026-11-02,C036,F,General San Martin,Transferencia
+153,2,plato_principal,Bife,3,2026-11-02,C036,F,General San Martin,Transferencia
+153,3,plato_principal,Noquis de papa,3,2026-11-02,C036,F,General San Martin,Transferencia
+153,4,plato_principal,Pollo grillado,3,2026-11-02,C036,F,General San Martin,Transferencia
+153,5,plato_principal,Pollo con brocoli cremoso,3,2026-11-02,C036,F,General San Martin,Transferencia
+153,6,plato_principal,Milanesa napolitana,4,2026-11-02,C036,F,General San Martin,Transferencia
+153,7,plato_principal,Souffle de zapallitos,2,2026-11-02,C036,F,General San Martin,Transferencia
+153,8,guarnicion,Espinaca y huevo,2,2026-11-02,C036,F,General San Martin,Transferencia
+153,9,guarnicion,Zanahoria y huevo,1,2026-11-02,C036,F,General San Martin,Transferencia
+153,10,guarnicion,Brocoli al vapor,3,2026-11-02,C036,F,General San Martin,Transferencia
+153,11,guarnicion,Papa asada,4,2026-11-02,C036,F,General San Martin,Transferencia
+154,1,plato_principal,Pastel de papa,1,2026-11-02,C019,F,CABA,Transferencia
+154,2,plato_principal,Milanesa a la florentina,1,2026-11-02,C019,F,CABA,Transferencia
+154,3,plato_principal,Milanesa napolitana,1,2026-11-02,C019,F,CABA,Transferencia
+154,4,plato_principal,Tortilla de papa,1,2026-11-02,C019,F,CABA,Transferencia
+154,5,plato_principal,Croqueta de pollo y espinaca,1,2026-11-02,C019,F,CABA,Transferencia
+154,6,plato_principal,Pescado al papillote,1,2026-11-02,C019,F,CABA,Transferencia
+154,7,plato_principal,Noquis de papa,1,2026-11-02,C019,F,CABA,Transferencia
+154,8,plato_principal,"Wok de arroz yamani, vegetales y ternera",1,2026-11-02,C019,F,CABA,Transferencia
+154,9,plato_principal,Bife,1,2026-11-02,C019,F,CABA,Transferencia
+154,10,plato_principal,"Salteado de pasta, vegetales y pollo",1,2026-11-02,C019,F,CABA,Transferencia
+154,11,guarnicion,Papa asada,1,2026-11-02,C019,F,CABA,Transferencia
+154,12,guarnicion,Milhoja de papa,1,2026-11-02,C019,F,CABA,Transferencia
+154,13,guarnicion,Croqueta de zanahoria y zucchini,1,2026-11-02,C019,F,CABA,Transferencia
+154,14,guarnicion,Vegetales asados,1,2026-11-02,C019,F,CABA,Transferencia
+155,1,plato_principal,Crepes de puerro y queso,2,2026-11-03,C033,F,General San Martin,Transferencia
+155,2,plato_principal,Calabaza rellena de humita y queso,2,2026-11-03,C033,F,General San Martin,Transferencia
+155,3,plato_principal,Papa asada rellena de espinaca,1,2026-11-03,C033,F,General San Martin,Transferencia
+155,4,plato_principal,"Tarta de jamon, queso y huevo",2,2026-11-03,C033,F,General San Martin,Transferencia
+155,5,plato_principal,Pollo al limon con miel,2,2026-11-03,C033,F,General San Martin,Transferencia
+155,6,plato_principal,Tortilla de acelga,1,2026-11-03,C033,F,General San Martin,Transferencia
+155,7,plato_principal,Cerdo a la cerveza,2,2026-11-03,C033,F,General San Martin,Transferencia
+155,8,plato_principal,Morron relleno de carne y queso,2,2026-11-03,C033,F,General San Martin,Transferencia
+155,9,guarnicion,Vegetales asados,2,2026-11-03,C033,F,General San Martin,Transferencia
+155,10,guarnicion,Batata asada,2,2026-11-03,C033,F,General San Martin,Transferencia
+156,1,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-11-05,C011,M,CABA,Transferencia
+156,2,plato_principal,Pastel de papa,2,2026-11-05,C011,M,CABA,Transferencia
+156,3,plato_principal,Milanesa a la florentina,2,2026-11-05,C011,M,CABA,Transferencia
+156,4,plato_principal,Pasta larga con estofado de carne,2,2026-11-05,C011,M,CABA,Transferencia
+156,5,plato_principal,Cerdo a la barbacoa,2,2026-11-05,C011,M,CABA,Transferencia
+156,6,plato_principal,Bifecitos de cerdo con crema de cebolla,2,2026-11-05,C011,M,CABA,Transferencia
+156,7,plato_principal,Noquis de papa,1,2026-11-05,C011,M,CABA,Transferencia
+156,8,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-11-05,C011,M,CABA,Transferencia
+156,9,guarnicion,Papa asada,2,2026-11-05,C011,M,CABA,Transferencia
+156,10,guarnicion,Batata asada,2,2026-11-05,C011,M,CABA,Transferencia
+156,11,guarnicion,Brocoli salteado,2,2026-11-05,C011,M,CABA,Transferencia
+157,1,plato_principal,Pollo al limon con miel,2,2026-11-04,C038,M,CABA,Transferencia
+157,2,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-11-04,C038,M,CABA,Transferencia
+157,3,plato_principal,Cerdo a la barbacoa,3,2026-11-04,C038,M,CABA,Transferencia
+157,4,plato_principal,Bifecitos de cerdo con crema de cebolla,2,2026-11-04,C038,M,CABA,Transferencia
+157,5,plato_principal,Bife,3,2026-11-04,C038,M,CABA,Transferencia
+157,6,plato_principal,Pollo grillado,2,2026-11-04,C038,M,CABA,Transferencia
+157,7,plato_principal,Noquis de papa,2,2026-11-04,C038,M,CABA,Transferencia
+157,8,plato_principal,"Wok de arroz yamani, vegetales y ternera",3,2026-11-04,C038,M,CABA,Transferencia
+157,9,plato_principal,Tarta de atun y zapallitos,2,2026-11-04,C038,M,CABA,Transferencia
+157,10,guarnicion,Calabaza asada,2,2026-11-04,C038,M,CABA,Transferencia
+157,11,guarnicion,Batata asada,3,2026-11-04,C038,M,CABA,Transferencia
+157,12,guarnicion,Brocoli salteado,2,2026-11-04,C038,M,CABA,Transferencia
+157,13,guarnicion,Milhoja de papa,2,2026-11-04,C038,M,CABA,Transferencia
+158,1,plato_principal,Pollo a la toscana,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,2,plato_principal,Pollo al verdeo,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,3,plato_principal,Carne al horno,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,4,plato_principal,Solomillo a la mostaza,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,5,plato_principal,Tortilla de acelga,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,6,plato_principal,Milanesa napolitana,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,7,plato_principal,Bife,4,2026-11-06,C032,M,San Isidro,Tarjeta
+158,8,plato_principal,Pollo grillado,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,9,plato_principal,Canelones de verdura y ricota,3,2026-11-06,C032,M,San Isidro,Tarjeta
+158,10,plato_principal,Noquis de espinaca,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,11,plato_principal,Cerdo a la barbacoa,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,12,plato_principal,Agnolottis de jamon y queso,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,13,plato_principal,Bife a la criolla,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,14,guarnicion,Pasta,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,15,guarnicion,Papa asada,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,16,guarnicion,Vegetales asados,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,17,guarnicion,Batata asada,1,2026-11-06,C032,M,San Isidro,Tarjeta
+158,18,guarnicion,Pure de papa,2,2026-11-06,C032,M,San Isidro,Tarjeta
+158,19,guarnicion,Lechuga y tomate,4,2026-11-06,C032,M,San Isidro,Tarjeta
+158,20,guarnicion,Pure mixto,1,2026-11-06,C032,M,San Isidro,Tarjeta
+159,1,plato_principal,Tortilla de papa,2,2026-11-05,C013,F,CABA,Transferencia
+159,2,plato_principal,"Tarta de puerro, cebolla y queso",2,2026-11-05,C013,F,CABA,Transferencia
+159,3,plato_principal,Milhoja de vegetales y queso,10,2026-11-05,C013,F,CABA,Transferencia
+160,1,plato_principal,Pollo al limon con miel,2,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,2,plato_principal,Milanesa a la florentina,1,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,3,plato_principal,"Canelones de calabaza, choclo y queso",1,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,4,plato_principal,Crepes de puerro y queso,2,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,5,plato_principal,Pastel de papa,2,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,6,plato_principal,Croqueta de pollo y espinaca,1,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,7,plato_principal,Pollo al horno,1,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,8,guarnicion,Calabaza asada,1,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,9,guarnicion,Papa asada,3,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+160,10,guarnicion,Pure mixto,1,2026-11-10,C037,F,Vicente Lopez,Tarjeta
+161,1,plato_principal,Pastel de bondiola y batata,1,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,2,plato_principal,Pastel de papa,2,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,3,plato_principal,Morron relleno de carne y queso,1,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,4,plato_principal,Croqueta de pollo y espinaca,1,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,5,plato_principal,Souffle de zapallitos,1,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,6,plato_principal,Milanesa napolitana,4,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,7,plato_principal,Tarta de atun y zapallitos,3,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,8,plato_principal,"Tarta de jamon, queso y huevo",1,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,9,guarnicion,Batata asada,1,2026-11-09,C034,M,3 de Febrero,Transferencia
+161,10,guarnicion,Vegetales asados,4,2026-11-09,C034,M,3 de Febrero,Transferencia
+162,1,plato_principal,Pastel de papa,2,2026-11-16,C011,M,CABA,Transferencia
+162,2,plato_principal,Pan de carne,1,2026-11-16,C011,M,CABA,Transferencia
+162,3,plato_principal,"Croqueta de atun, papa y queso",1,2026-11-16,C011,M,CABA,Transferencia
+162,4,plato_principal,Cerdo a la barbacoa,2,2026-11-16,C011,M,CABA,Transferencia
+162,5,plato_principal,Pollo al verdeo,2,2026-11-16,C011,M,CABA,Transferencia
+162,6,plato_principal,Noquis de espinaca,2,2026-11-16,C011,M,CABA,Transferencia
+162,7,plato_principal,"Tarta de jamon, queso y huevo",1,2026-11-16,C011,M,CABA,Transferencia
+162,8,plato_principal,Matambrito de pollo relleno,1,2026-11-16,C011,M,CABA,Transferencia
+162,9,plato_principal,Croqueta de pollo y espinaca,1,2026-11-16,C011,M,CABA,Transferencia
+162,10,plato_principal,Tarta de atun y zapallitos,1,2026-11-16,C011,M,CABA,Transferencia
+162,11,guarnicion,Batata asada,3,2026-11-16,C011,M,CABA,Transferencia
+162,12,guarnicion,Vegetales asados,3,2026-11-16,C011,M,CABA,Transferencia
+162,13,guarnicion,Calabaza asada,1,2026-11-16,C011,M,CABA,Transferencia
+162,14,guarnicion,Zanahoria y huevo,1,2026-11-16,C011,M,CABA,Transferencia
+163,1,plato_principal,Pollo a la toscana,1,2026-11-13,C022,M,CABA,Transferencia
+163,2,plato_principal,Pollo al verdeo,1,2026-11-13,C022,M,CABA,Transferencia
+163,3,plato_principal,Carne al horno,1,2026-11-13,C022,M,CABA,Transferencia
+163,4,plato_principal,Tortilla de acelga,1,2026-11-13,C022,M,CABA,Transferencia
+163,5,plato_principal,Tortilla de papa,1,2026-11-13,C022,M,CABA,Transferencia
+163,6,plato_principal,Milanesa napolitana,1,2026-11-13,C022,M,CABA,Transferencia
+163,7,plato_principal,Guiso de lentejas con carne,2,2026-11-13,C022,M,CABA,Transferencia
+163,8,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-11-13,C022,M,CABA,Transferencia
+163,9,plato_principal,"Tarta de jamon, queso y huevo",1,2026-11-13,C022,M,CABA,Transferencia
+163,10,plato_principal,Tarta de brocoli y queso,1,2026-11-13,C022,M,CABA,Transferencia
+163,11,plato_principal,Tarta de humita y queso,1,2026-11-13,C022,M,CABA,Transferencia
+163,12,plato_principal,Tarta de acelga y queso,1,2026-11-13,C022,M,CABA,Transferencia
+163,13,plato_principal,Albondiga de pollo al verdeo,1,2026-11-13,C022,M,CABA,Transferencia
+163,14,guarnicion,Pasta,1,2026-11-13,C022,M,CABA,Transferencia
+163,15,guarnicion,Papa asada,1,2026-11-13,C022,M,CABA,Transferencia
+163,16,guarnicion,Vegetales asados,1,2026-11-13,C022,M,CABA,Transferencia
+164,1,plato_principal,Tarta de brocoli y queso,2,2026-11-16,C004,M,San Miguel,Transferencia
+164,2,plato_principal,Tarta de humita y queso,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,3,plato_principal,Guiso de lentejas con carne,2,2026-11-16,C004,M,San Miguel,Transferencia
+164,4,plato_principal,"Guiso de verdura, carne y pasta",1,2026-11-16,C004,M,San Miguel,Transferencia
+164,5,plato_principal,Guiso de verdura y pasta,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,6,plato_principal,Pollo a la toscana,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,7,plato_principal,Pastel de bondiola y batata,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,8,plato_principal,Albondiga de pollo al verdeo,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,9,plato_principal,Estofado de osobuco,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,10,plato_principal,Tortilla de papa,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,11,plato_principal,Papa asada rellena de espinaca,2,2026-11-16,C004,M,San Miguel,Transferencia
+164,12,guarnicion,Pasta,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,13,guarnicion,Batata asada,1,2026-11-16,C004,M,San Miguel,Transferencia
+164,14,guarnicion,Papa hervida,1,2026-11-16,C004,M,San Miguel,Transferencia
+165,1,plato_principal,Milanesa napolitana,3,2026-11-16,C015,F,Vicente Lopez,Transferencia
+165,2,plato_principal,Tarta de atun y zapallitos,1,2026-11-16,C015,F,Vicente Lopez,Transferencia
+165,3,plato_principal,Tarta de brocoli y queso,1,2026-11-16,C015,F,Vicente Lopez,Transferencia
+165,4,plato_principal,Pollo al limon,1,2026-11-16,C015,F,Vicente Lopez,Transferencia
+165,5,plato_principal,Pollo grillado,2,2026-11-16,C015,F,Vicente Lopez,Transferencia
+165,6,plato_principal,Pollo al horno,2,2026-11-16,C015,F,Vicente Lopez,Transferencia
+166,1,plato_principal,Matambrito de pollo relleno,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,2,plato_principal,Pollo al verdeo,1,2026-11-18,C026,F,San Miguel,Efectivo
+166,3,plato_principal,Pastel de papa,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,4,plato_principal,"Croqueta de atun, papa y queso",2,2026-11-18,C026,F,San Miguel,Efectivo
+166,5,plato_principal,Milanesa napolitana,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,6,plato_principal,Tortilla de papa,1,2026-11-18,C026,F,San Miguel,Efectivo
+166,7,plato_principal,Noquis de papa,1,2026-11-18,C026,F,San Miguel,Efectivo
+166,8,plato_principal,Noquis de espinaca,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,9,plato_principal,Bife,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,10,plato_principal,Guiso de lentejas con carne,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,11,plato_principal,Tarta de atun y puerro,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,12,plato_principal,Tarta de humita y queso,2,2026-11-18,C026,F,San Miguel,Efectivo
+166,13,guarnicion,Pure de papa,8,2026-11-18,C026,F,San Miguel,Efectivo
+166,14,guarnicion,Vegetales asados,1,2026-11-18,C026,F,San Miguel,Efectivo
+167,1,plato_principal,Pastel de papa,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,2,plato_principal,Cerdo a la barbacoa,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,3,plato_principal,Pollo grillado,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,4,plato_principal,Milanesa de berenjena napolitana,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,5,plato_principal,Noquis de papa,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,6,plato_principal,Canelones de verdura y ricota,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,7,plato_principal,Crepes de puerro y queso,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,8,guarnicion,Batata asada,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,9,guarnicion,Vegetales asados,2,2026-11-18,C006,F,General San Martin,Transferencia
+167,10,guarnicion,Brocoli salteado,2,2026-11-18,C006,F,General San Martin,Transferencia
+168,1,plato_principal,Pollo al limon con miel,2,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,2,plato_principal,Cerdo a la barbacoa,1,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,3,plato_principal,Pechito de cerdo al horno,1,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,4,plato_principal,Milanesa napolitana,3,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,5,plato_principal,Noquis de papa,1,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,6,plato_principal,Tortilla de papa,1,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,7,plato_principal,Bife,1,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,8,guarnicion,Papa asada,4,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,9,guarnicion,Pure de papa,1,2026-11-23,C005,F,3 de Febrero,Transferencia
+168,10,guarnicion,Papa frita,3,2026-11-23,C005,F,3 de Febrero,Transferencia
+169,1,plato_principal,Pollo a la toscana,6,2026-11-19,C041,M,Morón,Transferencia
+169,2,plato_principal,Cerdo a la barbacoa,3,2026-11-19,C041,M,Morón,Transferencia
+169,3,plato_principal,Pechito de cerdo al horno,3,2026-11-19,C041,M,Morón,Transferencia
+169,4,plato_principal,Milanesa de berenjena napolitana,2,2026-11-19,C041,M,Morón,Transferencia
+169,5,guarnicion,Pasta,6,2026-11-19,C041,M,Morón,Transferencia
+169,6,guarnicion,Batata asada,3,2026-11-19,C041,M,Morón,Transferencia
+169,7,guarnicion,Brocoli salteado,3,2026-11-19,C041,M,Morón,Transferencia
+170,1,plato_principal,Tarta de atun y zapallitos,1,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,2,plato_principal,Tarta de brocoli y queso,1,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,3,plato_principal,"Wok de arroz yamani, vegetales y ternera",1,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,4,plato_principal,Canelones de pollo y verdura,1,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,5,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,6,plato_principal,Cerdo a la barbacoa,2,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,7,plato_principal,Bife,2,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,8,guarnicion,Batata asada,2,2026-11-24,C025,F,Vicente Lopez,Efectivo
+170,9,guarnicion,Milhoja de papa,2,2026-11-24,C025,F,Vicente Lopez,Efectivo
+171,1,plato_principal,"Wok de arroz yamani, vegetales y ternera",3,2026-11-17,C036,F,General San Martin,Transferencia
+171,2,plato_principal,Bife,6,2026-11-17,C036,F,General San Martin,Transferencia
+171,3,plato_principal,Taco de bondiola,2,2026-11-17,C036,F,General San Martin,Transferencia
+171,4,plato_principal,Milanesa de pollo,3,2026-11-17,C036,F,General San Martin,Transferencia
+171,5,plato_principal,Pollo con brocoli cremoso,3,2026-11-17,C036,F,General San Martin,Transferencia
+171,6,plato_principal,Tarta de acelga y queso,2,2026-11-17,C036,F,General San Martin,Transferencia
+171,7,plato_principal,"Tarta de jamon, queso y huevo",2,2026-11-17,C036,F,General San Martin,Transferencia
+171,8,guarnicion,Espinaca y huevo,3,2026-11-17,C036,F,General San Martin,Transferencia
+171,9,guarnicion,Zanahoria y huevo,1,2026-11-17,C036,F,General San Martin,Transferencia
+171,10,guarnicion,Milhoja de papa,2,2026-11-17,C036,F,General San Martin,Transferencia
+171,11,guarnicion,Brocoli al vapor,3,2026-11-17,C036,F,General San Martin,Transferencia
+172,1,plato_principal,Pollo a la toscana,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,2,plato_principal,Pollo al verdeo,1,2026-11-17,C032,M,San Isidro,Tarjeta
+172,3,plato_principal,Carne al horno,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,4,plato_principal,Solomillo a la mostaza,1,2026-11-17,C032,M,San Isidro,Tarjeta
+172,5,plato_principal,Milanesa napolitana,3,2026-11-17,C032,M,San Isidro,Tarjeta
+172,6,plato_principal,Bife,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,7,plato_principal,Pollo grillado,1,2026-11-17,C032,M,San Isidro,Tarjeta
+172,8,plato_principal,Canelones de verdura y ricota,3,2026-11-17,C032,M,San Isidro,Tarjeta
+172,9,plato_principal,Noquis de espinaca,1,2026-11-17,C032,M,San Isidro,Tarjeta
+172,10,plato_principal,Cerdo a la barbacoa,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,11,plato_principal,Agnolottis de jamon y queso,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,12,plato_principal,Bife a la criolla,1,2026-11-17,C032,M,San Isidro,Tarjeta
+172,13,guarnicion,Pasta,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,14,guarnicion,Papa asada,3,2026-11-17,C032,M,San Isidro,Tarjeta
+172,15,guarnicion,Vegetales asados,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,16,guarnicion,Batata asada,1,2026-11-17,C032,M,San Isidro,Tarjeta
+172,17,guarnicion,Pure de papa,3,2026-11-17,C032,M,San Isidro,Tarjeta
+172,18,guarnicion,Lechuga y tomate,2,2026-11-17,C032,M,San Isidro,Tarjeta
+172,19,guarnicion,Pure mixto,1,2026-11-17,C032,M,San Isidro,Tarjeta
+173,1,plato_principal,Pollo al limon con miel,5,2026-11-24,C018,M,CABA,Tarjeta
+173,2,plato_principal,Pollo grillado,5,2026-11-24,C018,M,CABA,Tarjeta
+173,3,plato_principal,Pollo al horno,5,2026-11-24,C018,M,CABA,Tarjeta
+173,4,plato_principal,Tarta de atun y zapallitos,2,2026-11-24,C018,M,CABA,Tarjeta
+173,5,plato_principal,Tarta de calabaza y queso,2,2026-11-24,C018,M,CABA,Tarjeta
+173,6,plato_principal,"Tarta de calabaza, puerro y queso",1,2026-11-24,C018,M,CABA,Tarjeta
+173,7,guarnicion,Calabaza asada,5,2026-11-24,C018,M,CABA,Tarjeta
+173,8,guarnicion,Vegetales asados,5,2026-11-24,C018,M,CABA,Tarjeta
+174,1,plato_principal,Pollo al horno,2,2026-11-29,C001,F,CABA,Transferencia
+174,2,plato_principal,Filet de merluza al horno,2,2026-11-29,C001,F,CABA,Transferencia
+174,3,plato_principal,Crepes de puerro y queso,2,2026-11-29,C001,F,CABA,Transferencia
+174,4,plato_principal,Roll de berenjena con carne picada,1,2026-11-29,C001,F,CABA,Transferencia
+174,5,plato_principal,Pastel de pollo y calabaza con queso,2,2026-11-29,C001,F,CABA,Transferencia
+174,6,plato_principal,Falafel,1,2026-11-29,C001,F,CABA,Transferencia
+174,7,plato_principal,Tarta de acelga y queso,2,2026-11-29,C001,F,CABA,Transferencia
+174,8,plato_principal,"Tarta de puerro, cebolla y queso",2,2026-11-29,C001,F,CABA,Transferencia
+174,9,plato_principal,Tarta de atun y zapallitos,1,2026-11-29,C001,F,CABA,Transferencia
+174,10,plato_principal,Tarta de atun y puerro,1,2026-11-29,C001,F,CABA,Transferencia
+174,11,plato_principal,"Wok de vegetales, arroz y cerdo",1,2026-11-29,C001,F,CABA,Transferencia
+174,12,plato_principal,Pastel de papa,1,2026-11-29,C001,F,CABA,Transferencia
+174,13,plato_principal,Colita de cuadril rellena con verdura,1,2026-11-29,C001,F,CABA,Transferencia
+174,14,plato_principal,Tortilla de papa,1,2026-11-29,C001,F,CABA,Transferencia
+174,15,plato_principal,Tortilla de acelga,1,2026-11-29,C001,F,CABA,Transferencia
+174,16,guarnicion,Pure de calabaza,1,2026-11-29,C001,F,CABA,Transferencia
+174,17,guarnicion,Vegetales asados,2,2026-11-29,C001,F,CABA,Transferencia
+174,18,guarnicion,Milhoja de papa,2,2026-11-29,C001,F,CABA,Transferencia
+174,19,guarnicion,Batata asada,1,2026-11-29,C001,F,CABA,Transferencia
+175,1,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,2,plato_principal,Souffle de zapallitos,2,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,3,plato_principal,Pollo grillado,2,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,4,plato_principal,Milanesa de berenjena napolitana,1,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,5,plato_principal,Canelones de verdura y ricota,1,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,6,plato_principal,"Wok de vegetales, arroz yamani y pollo",2,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,7,plato_principal,Noquis de calabaza,1,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,8,guarnicion,Croqueta de zanahoria y zucchini,2,2026-11-30,C009,F,3 de Febrero,Transferencia
+175,9,guarnicion,Calabaza asada,1,2026-11-30,C009,F,3 de Febrero,Transferencia
+176,1,plato_principal,Colita de cuadril rellena con verdura,3,2026-12-01,C038,M,CABA,Transferencia
+176,2,plato_principal,Costillita de cerdo al limon,3,2026-12-01,C038,M,CABA,Transferencia
+176,3,plato_principal,Bifecitos de cerdo con crema de cebolla,3,2026-12-01,C038,M,CABA,Transferencia
+176,4,plato_principal,Zapallito relleno de carne y queso,3,2026-12-01,C038,M,CABA,Transferencia
+176,5,plato_principal,"Wok de vegetales, arroz y cerdo",2,2026-12-01,C038,M,CABA,Transferencia
+176,6,plato_principal,Roll de berenjena con carne picada,3,2026-12-01,C038,M,CABA,Transferencia
+176,7,plato_principal,Pollo grillado,3,2026-12-01,C038,M,CABA,Transferencia
+176,8,plato_principal,Bife,3,2026-12-01,C038,M,CABA,Transferencia
+176,9,plato_principal,Matambrito de pollo relleno,3,2026-12-01,C038,M,CABA,Transferencia
+176,10,plato_principal,Tarta de atun y zapallitos,2,2026-12-01,C038,M,CABA,Transferencia
+176,11,plato_principal,Tarta de acelga y queso,2,2026-12-01,C038,M,CABA,Transferencia
+176,12,guarnicion,Milhoja de papa,12,2026-12-01,C038,M,CABA,Transferencia
+176,13,guarnicion,Vegetales asados,4,2026-12-01,C038,M,CABA,Transferencia
+176,14,guarnicion,Papa asada,2,2026-12-01,C038,M,CABA,Transferencia
+177,1,plato_principal,Pollo a la toscana,1,2026-11-27,C032,M,San Isidro,Tarjeta
+177,2,plato_principal,Pollo al verdeo,2,2026-11-27,C032,M,San Isidro,Tarjeta
+177,3,plato_principal,Carne al horno,2,2026-11-27,C032,M,San Isidro,Tarjeta
+177,4,plato_principal,Solomillo a la mostaza,3,2026-11-27,C032,M,San Isidro,Tarjeta
+177,5,plato_principal,Milanesa napolitana,3,2026-11-27,C032,M,San Isidro,Tarjeta
+177,6,plato_principal,Bife,2,2026-11-27,C032,M,San Isidro,Tarjeta
+177,7,plato_principal,Canelones de verdura y ricota,1,2026-11-27,C032,M,San Isidro,Tarjeta
+177,8,plato_principal,Noquis de espinaca,1,2026-11-27,C032,M,San Isidro,Tarjeta
+177,9,plato_principal,Cerdo a la barbacoa,4,2026-11-27,C032,M,San Isidro,Tarjeta
+177,10,plato_principal,Agnolottis de jamon y queso,1,2026-11-27,C032,M,San Isidro,Tarjeta
+177,11,plato_principal,Bife a la criolla,1,2026-11-27,C032,M,San Isidro,Tarjeta
+177,12,guarnicion,Pasta,1,2026-11-27,C032,M,San Isidro,Tarjeta
+177,13,guarnicion,Papa asada,6,2026-11-27,C032,M,San Isidro,Tarjeta
+177,14,guarnicion,Vegetales asados,2,2026-11-27,C032,M,San Isidro,Tarjeta
+177,15,guarnicion,Batata asada,3,2026-11-27,C032,M,San Isidro,Tarjeta
+177,16,guarnicion,Pure de papa,3,2026-11-27,C032,M,San Isidro,Tarjeta
+177,17,guarnicion,Lechuga y tomate,2,2026-11-27,C032,M,San Isidro,Tarjeta
+178,1,plato_principal,"Ensalada tibia de lentejas, calabaza, espinaca y huevo",1,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,2,plato_principal,Milanesa napolitana,4,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,3,plato_principal,Pollo al verdeo,1,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,4,plato_principal,Colita de cuadril rellena con verdura,1,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,5,plato_principal,"Budin de calabaza, espinaca y queso",1,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,6,plato_principal,Noquis de papa rellenos de queso,1,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,7,plato_principal,"Tarta de jamon, queso y huevo",1,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,8,guarnicion,Papa frita,2,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,9,guarnicion,Papa asada,2,2026-12-01,C005,F,3 de Febrero,Transferencia
+178,10,guarnicion,Arroz y huevo,2,2026-12-01,C005,F,3 de Febrero,Transferencia
+179,1,plato_principal,Matambrito de pollo relleno,2,2026-12-02,C036,F,General San Martin,Transferencia
+179,2,plato_principal,Colita de cuadril rellena con verdura,4,2026-12-02,C036,F,General San Martin,Transferencia
+179,3,plato_principal,Zapallito relleno de carne y queso,2,2026-12-02,C036,F,General San Martin,Transferencia
+179,4,plato_principal,Pollo con brocoli cremoso,3,2026-12-02,C036,F,General San Martin,Transferencia
+179,5,plato_principal,Milanesa napolitana,4,2026-12-02,C036,F,General San Martin,Transferencia
+179,6,plato_principal,Milanesa de pollo,4,2026-12-02,C036,F,General San Martin,Transferencia
+179,7,plato_principal,"Ensalada de atun, choclo, lechuga, tomate, zanahoria y queso",1,2026-12-02,C036,F,General San Martin,Transferencia
+179,8,plato_principal,Tortilla de acelga,1,2026-12-02,C036,F,General San Martin,Transferencia
+179,9,guarnicion,Papa hervida,2,2026-12-02,C036,F,General San Martin,Transferencia
+179,10,guarnicion,Papa asada,4,2026-12-02,C036,F,General San Martin,Transferencia
+179,11,guarnicion,Arroz blanco,2,2026-12-02,C036,F,General San Martin,Transferencia
+179,12,guarnicion,Espinaca,4,2026-12-02,C036,F,General San Martin,Transferencia
+179,13,guarnicion,Brocoli al vapor,4,2026-12-02,C036,F,General San Martin,Transferencia
+180,1,plato_principal,Colita de cuadril rellena con verdura,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,2,plato_principal,Bifecitos de cerdo con crema de cebolla,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,3,plato_principal,Costillita de cerdo al limon,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,4,plato_principal,Pastel de papa,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,5,plato_principal,Zapallito relleno de carne y queso,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,6,plato_principal,"Wok de vegetales, arroz y cerdo",1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,7,plato_principal,Pollo al verdeo,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,8,plato_principal,Pollo a la toscana,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,9,plato_principal,Matambrito de pollo relleno,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,10,plato_principal,Milanesa napolitana,2,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,11,plato_principal,Pollo grillado,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,12,plato_principal,Bife,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+180,13,plato_principal,Pollo al horno,1,2026-12-01,C003,M,Ramos Mejia,Transferencia
+181,1,plato_principal,Pastel de papa,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,2,plato_principal,Colita de cuadril rellena con verdura,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,3,plato_principal,Milanesa napolitana,3,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,4,plato_principal,Pollo grillado,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,5,plato_principal,Tortilla de papa,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,6,plato_principal,Bife,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,7,plato_principal,Pollo al horno,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+181,8,plato_principal,Pollo con brocoli cremoso,1,2026-12-07,C015,F,Vicente Lopez,Transferencia
+182,1,plato_principal,Pollo a la toscana,1,2026-12-08,C032,M,San Isidro,Tarjeta
+182,2,plato_principal,Pollo al verdeo,2,2026-12-08,C032,M,San Isidro,Tarjeta
+182,3,plato_principal,Carne al horno,2,2026-12-08,C032,M,San Isidro,Tarjeta
+182,4,plato_principal,Solomillo a la mostaza,3,2026-12-08,C032,M,San Isidro,Tarjeta
+182,5,plato_principal,Milanesa napolitana,3,2026-12-08,C032,M,San Isidro,Tarjeta
+182,6,plato_principal,Bife,2,2026-12-08,C032,M,San Isidro,Tarjeta
+182,7,plato_principal,Noquis de espinaca,1,2026-12-08,C032,M,San Isidro,Tarjeta
+182,8,plato_principal,Cerdo a la barbacoa,4,2026-12-08,C032,M,San Isidro,Tarjeta
+182,9,plato_principal,Agnolottis de jamon y queso,1,2026-12-08,C032,M,San Isidro,Tarjeta
+182,10,plato_principal,Bife a la criolla,2,2026-12-08,C032,M,San Isidro,Tarjeta
+182,11,guarnicion,Pasta,1,2026-12-08,C032,M,San Isidro,Tarjeta
+182,12,guarnicion,Papa asada,6,2026-12-08,C032,M,San Isidro,Tarjeta
+182,13,guarnicion,Vegetales asados,2,2026-12-08,C032,M,San Isidro,Tarjeta
+182,14,guarnicion,Batata asada,3,2026-12-08,C032,M,San Isidro,Tarjeta
+182,15,guarnicion,Pure de papa,3,2026-12-08,C032,M,San Isidro,Tarjeta
+182,16,guarnicion,Lechuga y tomate,2,2026-12-08,C032,M,San Isidro,Tarjeta
+183,1,plato_principal,Bifecitos de cerdo con crema de cebolla,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,2,plato_principal,Colita de cuadril rellena con verdura,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,3,plato_principal,Costillita de cerdo al limon,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,4,plato_principal,Pastel de papa,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,5,plato_principal,Zapallito relleno de carne y queso,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,6,plato_principal,Pollo al verdeo,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,7,plato_principal,Matambrito de pollo relleno,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,8,plato_principal,Milanesa napolitana,2,2026-12-08,C003,M,Ramos Mejia,Transferencia
+183,9,plato_principal,Pollo con brocoli cremoso,1,2026-12-08,C003,M,Ramos Mejia,Transferencia
+184,1,plato_principal,Pollo al verdeo,1,2026-12-09,C022,M,CABA,Transferencia
+184,2,plato_principal,Pastel de papa,2,2026-12-09,C022,M,CABA,Transferencia
+184,3,plato_principal,Bifecitos de cerdo con crema de cebolla,1,2026-12-09,C022,M,CABA,Transferencia
+184,4,plato_principal,Noquis de papa rellenos de queso,2,2026-12-09,C022,M,CABA,Transferencia
+184,5,plato_principal,Agnolottis de calabaza y queso,1,2026-12-09,C022,M,CABA,Transferencia
+184,6,plato_principal,Milanesa napolitana,1,2026-12-09,C022,M,CABA,Transferencia
+184,7,plato_principal,Tortilla de papa,1,2026-12-09,C022,M,CABA,Transferencia
+184,8,plato_principal,Tortilla de acelga,1,2026-12-09,C022,M,CABA,Transferencia
+184,9,plato_principal,Tarta de atun y puerro,1,2026-12-09,C022,M,CABA,Transferencia
+184,10,plato_principal,Tarta de humita y queso,1,2026-12-09,C022,M,CABA,Transferencia
+184,11,plato_principal,"Tarta de puerro, cebolla y queso",1,2026-12-09,C022,M,CABA,Transferencia
+184,12,plato_principal,Tarta de acelga y queso,1,2026-12-09,C022,M,CABA,Transferencia
+185,1,plato_principal,Pollo al verdeo,2,2026-12-07,C030,F,Tigre,Transferencia
+185,2,plato_principal,Matambrito de pollo relleno,2,2026-12-07,C030,F,Tigre,Transferencia
+185,3,plato_principal,Costillita de cerdo al limon,1,2026-12-07,C030,F,Tigre,Transferencia
+185,4,plato_principal,Milanesa de pescado,2,2026-12-07,C030,F,Tigre,Transferencia
+185,5,plato_principal,Noquis de papa rellenos de queso,2,2026-12-07,C030,F,Tigre,Transferencia
+185,6,plato_principal,Zapallito relleno de carne y queso,1,2026-12-07,C030,F,Tigre,Transferencia
+185,7,plato_principal,Pollo a la toscana,2,2026-12-07,C030,F,Tigre,Transferencia
+185,8,plato_principal,Colita de cuadril rellena con verdura,1,2026-12-07,C030,F,Tigre,Transferencia
+185,9,plato_principal,Pastel de papa,1,2026-12-07,C030,F,Tigre,Transferencia
+186,1,plato_principal,Pollo al verdeo,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,2,plato_principal,Pastel de papa,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,3,plato_principal,Colita de cuadril rellena con verdura,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,4,plato_principal,Bifecitos de cerdo con crema de cebolla,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,5,plato_principal,Noquis de papa rellenos de queso,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,6,plato_principal,Zapallito relleno de carne y queso,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,7,plato_principal,"Wok de vegetales, arroz y cerdo",1,2026-12-10,C023,M,General San Martin,Transferencia
+186,8,plato_principal,Canelones de verdura y ricota,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,9,plato_principal,Pastel de pollo y calabaza con queso,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,10,plato_principal,Tarta de humita y queso,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,11,plato_principal,Pollo al horno,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,12,plato_principal,Milanesa napolitana,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,13,plato_principal,Milanesa de berenjena napolitana,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,14,plato_principal,Filet de merluza al horno,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,15,guarnicion,Brocoli salteado,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,16,guarnicion,Batata asada,3,2026-12-10,C023,M,General San Martin,Transferencia
+186,17,guarnicion,Coliflor salteado,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,18,guarnicion,Brocoli al vapor,1,2026-12-10,C023,M,General San Martin,Transferencia
+186,19,guarnicion,Vegetales asados,1,2026-12-10,C023,M,General San Martin,Transferencia
+187,1,plato_principal,Pollo grillado,3,2026-12-11,C008,F,CABA,Transferencia
+187,2,plato_principal,Pollo al horno,2,2026-12-11,C008,F,CABA,Transferencia
+187,3,plato_principal,Pollo al limon,1,2026-12-11,C008,F,CABA,Transferencia
+187,4,plato_principal,Filet de merluza al horno,4,2026-12-11,C008,F,CABA,Transferencia
+187,5,plato_principal,Pastel de papa,2,2026-12-11,C008,F,CABA,Transferencia
+187,6,plato_principal,Zapallito relleno de carne y queso,1,2026-12-11,C008,F,CABA,Transferencia
+187,7,plato_principal,Albondiga de carne,2,2026-12-11,C008,F,CABA,Transferencia
+187,8,plato_principal,Churrasquito de bondiola,2,2026-12-11,C008,F,CABA,Transferencia
+187,9,plato_principal,Agnolottis de jamon y queso,1,2026-12-11,C008,F,CABA,Transferencia
+187,10,plato_principal,"Lasaña de verdura, ricota, jamon y queso",1,2026-12-11,C008,F,CABA,Transferencia
+187,11,plato_principal,"Tarta de jamon, queso y huevo",2,2026-12-11,C008,F,CABA,Transferencia
+187,12,guarnicion,Pure de calabaza,2,2026-12-11,C008,F,CABA,Transferencia
+187,13,guarnicion,Papa y batata,2,2026-12-11,C008,F,CABA,Transferencia
+187,14,guarnicion,Papa asada,1,2026-12-11,C008,F,CABA,Transferencia
+187,15,guarnicion,Vegetales asados,1,2026-12-11,C008,F,CABA,Transferencia
+187,16,guarnicion,Batata asada,1,2026-12-11,C008,F,CABA,Transferencia
+187,17,guarnicion,Pure mixto,2,2026-12-11,C008,F,CABA,Transferencia
+187,18,guarnicion,Milhoja de papa,2,2026-12-11,C008,F,CABA,Transferencia
+187,19,guarnicion,Pure de papa,2,2026-12-11,C008,F,CABA,Transferencia
+187,20,guarnicion,Pure de batata,2,2026-12-11,C008,F,CABA,Transferencia
+188,1,plato_principal,Pechito de cerdo al horno,2,2026-12-11,C026,F,San Miguel,Efectivo
+188,2,plato_principal,Cerdo a la barbacoa,2,2026-12-11,C026,F,San Miguel,Efectivo
+188,3,plato_principal,Carne al horno,2,2026-12-11,C026,F,San Miguel,Efectivo
+188,4,plato_principal,Milanesa napolitana,2,2026-12-11,C026,F,San Miguel,Efectivo
+188,5,plato_principal,"Tarta de jamon, queso y huevo",2,2026-12-11,C026,F,San Miguel,Efectivo
+188,6,guarnicion,Vegetales asados,2,2026-12-11,C026,F,San Miguel,Efectivo
+188,7,guarnicion,Batata asada,2,2026-12-11,C026,F,San Miguel,Efectivo
+189,1,plato_principal,Pollo mediterraneo,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,2,plato_principal,Cerdo a la barbacoa,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,3,plato_principal,Pollo al limon,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,4,plato_principal,Milanesa napolitana,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,5,plato_principal,Bife,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,6,plato_principal,Tortilla de papa,1,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,7,plato_principal,Tortilla de acelga,1,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,8,plato_principal,Carne al horno,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+189,9,guarnicion,Batata asada,2,2026-12-16,C020,F,Vicente Lopez,Efectivo
+190,1,plato_principal,Pechito de cerdo al horno,2,2026-12-14,C024,F,CABA,Transferencia
+190,2,plato_principal,Pastel de bondiola y batata,2,2026-12-14,C024,F,CABA,Transferencia
+190,3,plato_principal,Carne al horno,2,2026-12-14,C024,F,CABA,Transferencia
+190,4,plato_principal,Pollo mediterraneo,2,2026-12-14,C024,F,CABA,Transferencia
+190,5,plato_principal,"Tarta de puerro, cebolla y queso",2,2026-12-14,C024,F,CABA,Transferencia
+190,6,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-12-14,C024,F,CABA,Transferencia
+190,7,plato_principal,Souffle de espinaca y ricota con queso,2,2026-12-14,C024,F,CABA,Transferencia
+190,8,guarnicion,Vegetales asados,4,2026-12-14,C024,F,CABA,Transferencia
+190,9,guarnicion,Coliflor salteado,2,2026-12-14,C024,F,CABA,Transferencia
+191,1,plato_principal,Pechito de cerdo al horno,2,2026-12-16,C029,F,CABA,Transferencia
+191,2,plato_principal,Pastel de bondiola y batata,2,2026-12-16,C029,F,CABA,Transferencia
+191,3,plato_principal,Carne al horno,2,2026-12-16,C029,F,CABA,Transferencia
+191,4,plato_principal,Pollo mediterraneo,2,2026-12-16,C029,F,CABA,Transferencia
+191,5,plato_principal,"Tarta de puerro, cebolla y queso",2,2026-12-16,C029,F,CABA,Transferencia
+191,6,plato_principal,"Salteado de pasta, vegetales y pollo",2,2026-12-16,C029,F,CABA,Transferencia
+191,7,plato_principal,Souffle de espinaca y ricota con queso,2,2026-12-16,C029,F,CABA,Transferencia
+191,8,guarnicion,Vegetales asados,4,2026-12-16,C029,F,CABA,Transferencia
+191,9,guarnicion,Coliflor salteado,2,2026-12-16,C029,F,CABA,Transferencia
+192,1,plato_principal,Agnolottis de jamon y queso,3,2026-12-15,C036,F,General San Martin,Transferencia
+192,2,plato_principal,Carne al horno,3,2026-12-15,C036,F,General San Martin,Transferencia
+192,3,plato_principal,Milanesa de pollo,3,2026-12-15,C036,F,General San Martin,Transferencia
+192,4,plato_principal,Medallon de pollo,3,2026-12-15,C036,F,General San Martin,Transferencia
+192,5,plato_principal,Pollo grillado,2,2026-12-15,C036,F,General San Martin,Transferencia
+192,6,guarnicion,Papa asada,3,2026-12-15,C036,F,General San Martin,Transferencia
+192,7,guarnicion,Espinaca y huevo,3,2026-12-15,C036,F,General San Martin,Transferencia
+192,8,guarnicion,Pure de papa,2,2026-12-15,C036,F,General San Martin,Transferencia
+192,9,guarnicion,Zanahoria y huevo,1,2026-12-15,C036,F,General San Martin,Transferencia
+192,10,guarnicion,Croqueta de brocoli,2,2026-12-15,C036,F,General San Martin,Transferencia
+193,1,plato_principal,Colita de cuadril rellena con verdura,2,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,2,plato_principal,Bifecitos de cerdo con crema de cebolla,2,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,3,plato_principal,Costillita de cerdo al limon,2,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,4,plato_principal,Pastel de papa,2,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,5,plato_principal,Zapallito relleno de carne y queso,2,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,6,plato_principal,Milanesa napolitana,2,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,7,plato_principal,Canelones de verdura y ricota,1,2026-12-16,C003,M,Ramos Mejia,Transferencia
+193,8,plato_principal,Filet de merluza al horno,1,2026-12-16,C003,M,Ramos Mejia,Transferencia
+194,1,plato_principal,Tarta de brocoli y queso,3,2026-12-21,C004,M,San Miguel,Transferencia
+194,2,plato_principal,Tarta de humita y queso,3,2026-12-21,C004,M,San Miguel,Transferencia
+194,3,plato_principal,Guiso de lentejas con carne,2,2026-12-21,C004,M,San Miguel,Transferencia
+194,4,plato_principal,Pollo a la toscana,1,2026-12-21,C004,M,San Miguel,Transferencia
+194,5,plato_principal,Albondiga de pollo al verdeo,1,2026-12-21,C004,M,San Miguel,Transferencia
+194,6,plato_principal,Estofado de osobuco,2,2026-12-21,C004,M,San Miguel,Transferencia
+194,7,plato_principal,Papa asada rellena de espinaca,2,2026-12-21,C004,M,San Miguel,Transferencia
+194,8,guarnicion,Pasta,1,2026-12-21,C004,M,San Miguel,Transferencia
+194,9,guarnicion,Batata asada,1,2026-12-21,C004,M,San Miguel,Transferencia
+194,10,guarnicion,Papa hervida,2,2026-12-21,C004,M,San Miguel,Transferencia
