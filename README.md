@@ -32,5 +32,5 @@ Periodo: Pedidos desde 04/02/2026 hasta el 21/12/2026
 |-----------|-----------|-----------|
 | Modelo que predice la media total | La media es 9 | 16 Viandas |
 | Modelo que predice repitiendo el valor del día anterior | - | 20 Viandas |
-| Modelo que predice el promedio movil de las ultimas 4 semanas (28 días incluyendo el día actual) | - | 14.93 Viandas |
+| Modelo que predice el promedio movil de las ultimas 4 semanas (28 días, no incluye el día actual) | - | 14.93 Viandas |
 ## Resultado
